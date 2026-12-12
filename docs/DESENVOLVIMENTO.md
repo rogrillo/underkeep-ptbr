@@ -129,7 +129,22 @@ chave e, quando a chave falta no idioma ativo, mostra o inglês. Para traduzir u
 - o ID precisa existir na referência `en` e não pode existir em outra categoria do `es`, porque o jogo funde as tabelas
   e rejeita IDs repetidos.
 
-Sem a exceção, a entrada continua bloqueada.
+Sem a exceção, a entrada continua bloqueada. Se uma atualização posterior trouxer o ID para o `es`, o aviso
+`SLOT_ADDITION_OBSOLETE` pede que a exceção seja retirada: a entrada volta a ser uma substituição comum.
+
+**IDs que faltam na referência `en`.** O caso inverso: um defeito no texto inglês faz um ID sumir do `en`, mas ele
+continua no `es` e o jogo ainda o exibe. Na 1.0.7, `lantern_finale_paladin_02` perdeu o `]]` e engoliu
+`lantern_finale_paladin_03`. Para manter essa fala em português, registre a exceção `MISSING_IN_REFERENCE`, com
+justificativa, e use em `source_sha256` o hash de texto vazio
+(`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`). Assim:
+- o validador troca o erro `UNKNOWN_ID` pelo aviso `REFERENCE_GAP` e confere tokens e comprimento contra o texto do
+  slot;
+- o pack-sombra só substitui o texto existente: o ID precisa estar no `es`, e a exceção não combina com
+  `MISSING_IN_SLOT` (erro `REFERENCE_GAP_INVALID`);
+- o `compare_builds.py` conta a entrada como "sem referência (exceção)", não como órfã;
+- quando o ID voltar ao `en`, a entrada fica desatualizada e o aviso `REFERENCE_GAP_OBSOLETE` pede a revisão.
+
+Detalhes em `docs/DECISOES.md` (ADR-003).
 
 ### Quando o jogo for atualizado
 
@@ -153,6 +168,12 @@ Guarde, na pasta local, a extração e o inventário da build suportada: eles s�
    ```
 
 5. Traduza as entradas novas e revise as alteradas. Atualize `source_sha256` só depois de revisar o texto.
+   - Confira os avisos `SLOT_ADDITION_OBSOLETE` e `REFERENCE_GAP_OBSOLETE` e os IDs que sumiram do `en`: um ID que
+     some do `en` mas continua no `es` pode ser um defeito de marcação do original (veja acima), não uma remoção.
+   - Rode `shadow-verify` no pack novo e compare os hashes dos arquivos do pack com os do jogo: só os 4 arquivos de
+     texto `es` devem diferir.
+   - Um teste de migração com a Beta anterior instalada (como `tests/test_update_from_beta3.py`) cobre o caso do
+     jogador que recebeu a atualização com a tradução antiga instalada.
 6. Atualize `project.json` com os hashes dos arquivos instalados, nunca apenas o número da build.
 7. Rode `l10n-validate`, a suíte e os testes de fumaça dos dois pacotes.
 

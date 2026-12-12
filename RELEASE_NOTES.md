@@ -1,9 +1,80 @@
+# Underkeep PT-BR v0.1.0-beta.4 (em preparação)
+
+> **Ainda não publicada.** Versão candidata para o **Underkeep 1.0.7** (Steam build `27294428`). Os testes
+> automatizados e de instalação foram aprovados; o playtest no jogo ainda não foi feito. Validação em
+> [docs/VALIDACAO_BETA4.md](docs/VALIDACAO_BETA4.md); rascunho do texto da release em
+> [release/GITHUB_RELEASE_v0.1.0-beta.4.md](release/GITHUB_RELEASE_v0.1.0-beta.4.md).
+
+## Novidades
+
+- **Compatibilidade com o Underkeep 1.0.7**, build `27294428`. O instalador reconhece a build nova e continua recusando
+  versões incompatíveis, inclusive a 1.0.6, sem alterar nada.
+- **5.801 de 5.801** entradas traduzíveis identificadas e traduzidas:
+  - diálogos e narrativa: 3.537;
+  - interface: 1.108;
+  - itens: 843;
+  - habilidades: 313.
+- **Textos novos da 1.0.7:**
+  - troca de arma: dica do botão, comando e passo do tutorial;
+  - dano adicional contra mortos-vivos, nas linhas de atributo dos itens;
+  - rótulo Brenna no mapa.
+- **Textos alterados pelo patch:** a 1.0.7 revisou o inglês de cerca de 500 falas e textos de interface. 248 entradas
+  foram retraduzidas; nas outras 252 a mudança era só de forma e a tradução foi conferida e mantida.
+- O tooltip de **Constituição** voltou a ter título, como no original.
+- **Atualização a partir da Beta 3:** o instalador encontra a versão anterior e oferece removê-la antes de instalar a
+  nova. Saves, configurações e outros mods são preservados.
+- Os cinco textos que a Beta 3 acrescentava ao espanhol (páginas 7 e 8 do "Como jogar" e Poção do esquecimento) agora
+  existem no espanhol original e são traduzidos como os demais.
+- Uma fala do desfecho da lanterna, que o inglês da 1.0.7 perdeu por um defeito de marcação, continua traduzida
+  (ADR-003 em [docs/DECISOES.md](docs/DECISOES.md)).
+
+## Resultados dos testes
+
+| Plataforma ou verificação | Resultado |
+|---|---|
+| Windows | **playtest pendente** |
+| Steam Deck | **playtest pendente** |
+| Testes de fumaça dos dois pacotes | aprovados localmente (Windows 18/18, Steam Deck 14/14) |
+| Atualização a partir da Beta 3 | aprovada em testes automáticos e numa simulação com os executáveis reais e uma pasta Documentos de teste |
+| Testes automatizados | aprovados localmente (235 aprovados, 3 pulados); CI pendente |
+
+## Compatibilidade
+
+| | |
+|---|---|
+| Jogo | Underkeep **1.0.7**, Steam build **27294428**. Outras versões são recusadas |
+| Windows 11 (64 bits) | testes automáticos e de instalação; playtest pendente |
+| Steam Deck (SteamOS, Proton) | testes automáticos e de instalação; playtest pendente |
+| Windows 10, outras distribuições Linux | não testados |
+
+## Atualizar a partir da Beta 3
+
+1. Feche o jogo.
+2. Execute o instalador da Beta 4 e aceite remover a Beta 3 quando ele perguntar. Se preferir, desinstale a Beta 3
+   antes, com o desinstalador dela.
+3. Escolha **Español** nas opções de idioma.
+
+Detalhes em [docs/ATUALIZACAO_1.0.7.md](docs/ATUALIZACAO_1.0.7.md).
+
+## Limitações conhecidas
+
+- **Revisão humana em andamento**, inclusive das 256 entradas novas ou alteradas para a 1.0.7.
+- A tradução ocupa o lugar do **espanhol**.
+- Projeto comunitário, gratuito e não oficial, feito com assistência de IA e supervisão humana, sem afiliação com a
+  Rake in Grass.
+
+---
+
 # Underkeep PT-BR v0.1.0-beta.3
 
 > **Publicada em 19/11/2026** como *pre-release*:
 > [página da release v0.1.0-beta.3](https://github.com/rogrillo/underkeep-ptbr/releases/tag/v0.1.0-beta.3), cujo texto
 > está em [release/GITHUB_RELEASE_v0.1.0-beta.3.md](release/GITHUB_RELEASE_v0.1.0-beta.3.md).
 > Compatível com o **Underkeep 1.0.6** (Steam build `26770834`).
+
+> [!IMPORTANT]
+> **Compatibilidade:** a Beta 3 funciona só com a build 26770834 (Underkeep 1.0.6). Ela não é compatível com a
+> atualização 1.0.7 (build 27294428). Veja [docs/ATUALIZACAO_1.0.7.md](docs/ATUALIZACAO_1.0.7.md).
 
 ## Novidades
 

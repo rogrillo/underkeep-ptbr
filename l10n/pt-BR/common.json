@@ -887,6 +887,18 @@
    "text": "Painel do personagem",
    "translation_status": "translated"
   },
+  "control_swap_weapons": {
+   "context": "Lista de comandos (1.0.7).",
+   "origin": "ia:fase-2f",
+   "review_note": "Fase 2F (patch 1.0.7): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "718e9edd1d7be39de6f9cc4aa58d7dc525308d7a01104faf58d914b1fd1d196f",
+   "terminology": [
+    "Swap Weapons -> Trocar de arma"
+   ],
+   "text": "Trocar de arma (herói)",
+   "translation_status": "translated"
+  },
   "control_use_skill": {
    "origin": "ia:lote-01",
    "review_note": "Padronização de caixa de frase autorizada na Fase 1F.",
@@ -1505,11 +1517,11 @@
    "translation_status": "translated"
   },
   "hero_class_bloodmage_desc": {
-   "origin": "ia:fase-2a",
-   "review_note": "Fase 2A (patch 1.0.6): original alterado; retradução por IA. Revisão humana pendente. Origem anterior: ia:lote-03.",
+   "origin": "ia:fase-2f",
+   "review_note": "Fase 2F (patch 1.0.7): original en revisado; retraduzido por IA (origem anterior: ia:fase-2a). Revisão humana pendente.",
    "review_status": "pending",
-   "source_sha256": "9a2e10113fafb9ef12884c097776b8e6d0f31e7af2465a469167a547b7e65bcf",
-   "text": "{italic}{color_text_darker}O Mago de sangue extrai força da morte e do sangue. O poder nunca é de graça, e toda magia cobra um preço.\r\n\r\n{regular}{color_text}Magos de sangue precisam de ossos para lançar suas magias. Sem restos mortais, pagam com o próprio sangue.\r\n\r\nSua magia gira em torno de dano de sangue e ferramentas de execução: marcar alvos, abrir feridas que sangram e liberar magias de sangue devastadoras.\r\n\r\n{color_text}Atributo principal:{color_white} Constituição\r\n{color_text}Embora a Constituição seja seu atributo principal, Magos de sangue também devem considerar a Sabedoria se pretendem usar equipamentos mágicos.\r\n",
+   "source_sha256": "c51cb2a2fb92c41fdfa0e2adaf79330e28bfba9335dfeb18ad8afffaf9c690ab",
+   "text": "{italic}{color_text_darker}O Mago de sangue extrai força da morte e do sangue. O poder nunca é de graça, e toda magia cobra um preço.\r\n\r\n{regular}{color_text}Magos de sangue precisam de ossos para lançar suas magias. Sem restos mortais, pagam com o próprio sangue.\r\n\r\nSua magia gira em torno de dano de sangue e ferramentas de execução: marcar alvos, abrir feridas que sangram e liberar magias de sangue devastadoras.\r\n\r\nMagos de sangue costumam lutar na retaguarda, mas a Constituição alta também permite que se aguentem na linha de frente, o que torna viável um estilo híbrido.\r\n\r\n{color_text}Atributo principal:{color_white} Constituição\r\n{color_text}Embora a Constituição seja seu atributo principal, Magos de sangue também devem considerar a Sabedoria para equipamentos mágicos, ou a Força para lutar na linha de frente com armas e armaduras mais pesadas.\r\n",
    "translation_status": "translated"
   },
   "hero_class_paladin": {
@@ -1537,11 +1549,11 @@
    "translation_status": "translated"
   },
   "hero_class_thief_desc": {
-   "origin": "ia:fase-2a",
-   "review_note": "Fase 2A (patch 1.0.6): original alterado; retradução por IA. Revisão humana pendente. Origem anterior: ia:lote-03.",
+   "origin": "ia:fase-2f",
+   "review_note": "Fase 2F (patch 1.0.7): original en revisado; retraduzido por IA (origem anterior: ia:fase-2a). Revisão humana pendente.",
    "review_status": "pending",
-   "source_sha256": "a3d232a376014150764c177c53f8454a95e2331c7e15b8fa7e75b7a39762adcd",
-   "text": "{italic}{color_text_darker}O Ladrão é um combatente rápido e ágil que confia na esquiva em vez da armadura. Pode lutar na linha de frente, usando adagas e lâminas leves para desferir golpes precisos e devastadores.\r\n\r\n{regular}{color_text}Ladrões são especialistas em chance de crítico, recursos de esquiva, golpes que causam sangramento e dano adicional contra alvos já enfraquecidos. Destacam-se no combate com espadas e adagas.\r\n\r\n{color_text}Atributo principal:{color_white} Destreza\r\n{color_text}Embora a Destreza seja seu atributo principal, Ladrões também devem considerar a Força se pretendem usar armas e armaduras mais pesadas.\r\n",
+   "source_sha256": "cc5222c3b0103ce8965dbca604e29b893c5e2af7676a4bb0784221b562e457dc",
+   "text": "{italic}{color_text_darker}O Ladrão é um combatente rápido e ágil que confia na esquiva em vez da armadura. Costuma lutar na linha de frente, usando adagas e lâminas leves para desferir golpes precisos e devastadores.\r\n\r\n{regular}{color_text}Ladrões são especialistas em chance de crítico, recursos de esquiva, golpes que causam sangramento e dano adicional contra alvos já enfraquecidos. Destacam-se no combate com espadas e adagas.\r\n\r\n{color_text}Atributo principal:{color_white} Destreza\r\n{color_text}Embora a Destreza seja seu atributo principal, Ladrões também devem considerar a Força se pretendem usar armas e armaduras mais pesadas.\r\n",
    "translation_status": "translated"
   },
   "hero_class_voidcaller": {
@@ -1821,14 +1833,8 @@
    "translation_status": "translated"
   },
   "how_to_play_page_7": {
-   "exceptions": [
-    {
-     "code": "MISSING_IN_SLOT",
-     "justification": "Entrada nova do patch 1.0.6 presente no en e ausente no slot es; acrescentada ao fim da tabela es (o jogo resolve por chave; sem ela, cai no inglês)."
-    }
-   ],
    "origin": "ia:fase-2a",
-   "review_note": "Fase 2A (patch 1.0.6): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_note": "Fase 2A (patch 1.0.6): entrada nova traduzida por IA. Revisão humana pendente. | Fase 2F (1.0.7): o slot es passou a ter este ID; exceção MISSING_IN_SLOT removida (agora é substituição comum).",
    "review_status": "pending",
    "source_sha256": "e39ae99b0f4761e1631d8b36c62e2a0dd83bbed348988bc61e1fd2358700ec91",
    "terminology": [
@@ -1838,14 +1844,8 @@
    "translation_status": "translated"
   },
   "how_to_play_page_8": {
-   "exceptions": [
-    {
-     "code": "MISSING_IN_SLOT",
-     "justification": "Entrada nova do patch 1.0.6 presente no en e ausente no slot es; acrescentada ao fim da tabela es (o jogo resolve por chave; sem ela, cai no inglês)."
-    }
-   ],
    "origin": "ia:fase-2a",
-   "review_note": "Fase 2A (patch 1.0.6): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_note": "Fase 2A (patch 1.0.6): entrada nova traduzida por IA. Revisão humana pendente. | Fase 2F (1.0.7): o slot es passou a ter este ID; exceção MISSING_IN_SLOT removida (agora é substituição comum).",
    "review_status": "pending",
    "source_sha256": "8772ef33724403d801456885e1e3ce535b9b65f6f76dfb250930dce7c2707d44",
    "terminology": [
@@ -2279,6 +2279,15 @@
    "review_status": "pending",
    "source_sha256": "ff848d99c407baf3191c23709adca7bf11bc0d3a978c16dd712eb2ae958bc999",
    "text": "Causa %1 de dano adicional a inimigos sangrando.",
+   "translation_status": "translated"
+  },
+  "item_info_part_damage_up_to_undead": {
+   "context": "Linha de atributo do item (1.0.7); mesmo padrão de item_info_part_damage_up_to_animals.",
+   "origin": "ia:fase-2f",
+   "review_note": "Fase 2F (patch 1.0.7): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "5810bcbf2dc231710d122decbd8140ec05dea6cbefd293680a07493ba97c83df",
+   "text": "Causa %1 de dano adicional a mortos-vivos.",
    "translation_status": "translated"
   },
   "item_info_part_dex_up": {
@@ -3169,6 +3178,12 @@
    "translation_status": "translated"
   },
   "map_legend": {
+   "exceptions": [
+    {
+     "code": "LENGTH_OVER_SLOT",
+     "justification": "Fase 2F: o aviso surgiu porque o slot es da 1.0.7 encurtou o texto; o en e o PT-BR não mudaram desde a Beta 3, jogada sem relato de corte. Conferir no playtest."
+    }
+   ],
    "origin": "ia:lote-01",
    "review_status": "pending",
    "source_sha256": "e517481f7a7d2ae8d09d1e8136f77cb4ae433f463e02feeb35736b5f3af7565e",
@@ -4339,11 +4354,11 @@
    "translation_status": "translated"
   },
   "party_creator_short_info": {
-   "origin": "ia:fase-2a",
-   "review_note": "Fase 2A (patch 1.0.6): original alterado; retradução por IA. Revisão humana pendente. Origem anterior: ia:lote-03.",
+   "origin": "ia:fase-2f",
+   "review_note": "Fase 2F (patch 1.0.7): original en revisado; retraduzido por IA (origem anterior: ia:fase-2a). Revisão humana pendente.",
    "review_status": "pending",
-   "source_sha256": "8f6f3a9c15df1c828c957b20e375bca2b3c7bdea4ebab683731967cc833d3507",
-   "text": "Cada herói é definido pela Classe e pela Raça.\r\n\r\n{color_white}Classe{color_text} determina a função e o atributo principal do herói.\r\n\r\n{color_white}Raça{color_text} determina forças naturais, limitações e faixas de atributos.\r\n\r\n{color_white}Importante:{color_text} os atributos base não aumentam ao subir de nível. Armas, armaduras e acessórios podem exigir Força, Destreza ou Sabedoria mínimas, mesmo fora do atributo principal da classe.\r\n\r\nAtributos secundários baixos podem limitar suas opções de equipamento mais tarde.\r\n",
+   "source_sha256": "b092011a12d470a29239e3e403dcbc93b2592de7d414102f53e086c2b6693638",
+   "text": "Cada herói é definido pela Classe e pela Raça.\r\n\r\n{color_white}Classe{color_text} determina a função e o atributo principal do herói.\r\n\r\n{color_white}Raça{color_text} determina forças naturais, limitações e faixas de atributos.\r\n\r\n{color_white}Importante:{color_text} os atributos base não aumentam ao subir de nível. Atributos baixos fora do atributo principal da classe podem limitar suas opções de equipamento.\r\n",
    "translation_status": "translated"
   },
   "party_creator_start_game": {
@@ -5015,19 +5030,20 @@
    "translation_status": "translated"
   },
   "stats_critical": {
-   "origin": "ia:lote-02",
-   "review_note": "qa-auto:lote-02 (l10n-validate sem erros/avisos; amostragem IA). Revisão humana pendente.",
+   "context": "Rótulo da ficha com valor alinhado à direita.",
+   "origin": "ia:fase-2f",
+   "review_note": "Fase 2F (1.0.7): rótulo encurtado por IA, porque o estúdio encurtou o mesmo rótulo no slot es (sinal de falta de espaço na ficha); origem anterior: ia:lote-02. Revisão humana pendente.",
    "review_status": "pending",
    "source_sha256": "2f578249532d4c91b532234c652bc947f984618c4659074fb28e81809f4219d4",
-   "text": "Chance de crítico (corpo a corpo){a:right}{color_white}%1%",
+   "text": "Crítico corpo a corpo{a:right}{color_white}%1%",
    "translation_status": "translated"
   },
   "stats_critical_desc": {
-   "origin": "ia:fase-2a",
-   "review_note": "Fase 2A (patch 1.0.6): original alterado; retradução por IA. Revisão humana pendente. Origem anterior: ia:lote-02.",
+   "origin": "ia:fase-2f",
+   "review_note": "Fase 2F (patch 1.0.7): original en revisado; retraduzido por IA (origem anterior: ia:fase-2a). Revisão humana pendente.",
    "review_status": "pending",
-   "source_sha256": "839c87651ed0cce66aaa5c1f3480d839ffb2cf9fa08bc6a984be1df064e5b3fc",
-   "text": "{color_white}Chance de crítico{color_text}\\n\r\n{italic}{color_text_darker}Com que frequência você acerta como um herói lendário, e não como um qualquer.{regular}\\n\\n{color_text}Ataques corpo a corpo bem-sucedidos têm chance de causar 175% de dano. Alguns inimigos são imunes a dano crítico.\\n\\nChance de crítico = Destreza / 10 + bônus\r\n",
+   "source_sha256": "88b4ed82ca379ae8f87deb772c0732a6c7efdd63031106a5cb80a64316ca83e8",
+   "text": "{color_white}Chance de crítico corpo a corpo{color_text}\\n\r\n{italic}{color_text_darker}Com que frequência você acerta como um herói lendário, e não como um qualquer.{regular}\\n\\n{color_text}Ataques corpo a corpo bem-sucedidos têm chance de causar 175% de dano. Alguns inimigos são imunes a dano crítico.\\n\\nChance de crítico corpo a corpo = Destreza / 10 + bônus\r\n",
    "translation_status": "translated"
   },
   "stats_dex": {
@@ -5039,11 +5055,11 @@
    "translation_status": "translated"
   },
   "stats_dex_desc": {
-   "origin": "ia:fase-2a",
-   "review_note": "Fase 2A (patch 1.0.6): original alterado; retradução por IA. Revisão humana pendente. Origem anterior: ia:lote-02.",
+   "origin": "ia:fase-2f",
+   "review_note": "Fase 2F (patch 1.0.7): original en revisado; retraduzido por IA (origem anterior: ia:fase-2a). Revisão humana pendente.",
    "review_status": "pending",
-   "source_sha256": "2e624773c58d463a7f5ee62c6493c837e015ceb509d22328250cef6f5111258b",
-   "text": "{color_white}Destreza{color_text}\\n\r\n{italic}{color_text_darker}A arte de não tropeçar nos próprios pés e fingir que estava tudo nos planos.{regular}\\n\\n{color_text}Melhora a precisão à distância, o dano das armas baseadas em Destreza, a esquiva e os acertos críticos.\\n\\nCertas armas, armaduras e acessórios exigem uma Destreza mínima.\\n\\nChance de acerto à distância = Destreza x 9 - esquiva do inimigo\\n\r\nEsquiva = Destreza x 2\\n\r\nChance de crítico = Destreza / 10\\n\r\nChance de crítico à distância = Destreza / 7\r\n",
+   "source_sha256": "ba4f2d70f415fd7c2c8026bde539d5d2186a47b9bf8edd5c7a3a278bbde88067",
+   "text": "{color_white}Destreza{color_text}\\n\\n{italic}{color_text_darker}A arte de não tropeçar nos próprios pés e fingir que estava tudo nos planos.{regular}\\n\\n{color_text}Melhora a precisão à distância, o dano das armas baseadas em Destreza, a esquiva e os acertos críticos. Também contribui para o vigor ganho por nível.\\n\\nCertas armas, armaduras e acessórios exigem uma Destreza mínima.\\n\\nChance de acerto à distância = Destreza x 9 - esquiva do inimigo\\nEsquiva = Destreza x 2\\nChance de crítico = Destreza / 10\\nChance de crítico à distância = Destreza / 7\r\n",
    "translation_status": "translated"
   },
   "stats_end": {
@@ -5056,11 +5072,12 @@
    "translation_status": "translated"
   },
   "stats_end_desc": {
-   "origin": "ia:fase-2a",
-   "review_note": "Fase 2A (patch 1.0.6): original alterado; retradução por IA. Revisão humana pendente. Origem anterior: ia:lote-02.",
+   "context": "Fase 2F (1.0.7): o en voltou a ter o título do tooltip; a tradução também (pendência da Fase 2A resolvida).",
+   "origin": "ia:fase-2f",
+   "review_note": "Fase 2F (patch 1.0.7): original en revisado; retraduzido por IA (origem anterior: ia:fase-2a). Revisão humana pendente.",
    "review_status": "pending",
-   "source_sha256": "bd77d5c94d51a19e38e1d7f32cfc049bc35d169045c72c213406bc47bd449945",
-   "text": "{italic}{color_text_darker}Sua capacidade de aguentar. O atributo que decide se a exaustão vence ou se você ainda segue em frente.{regular}\\n\\n{color_text}Aumenta a vida e o vigor ganhos por nível, a recuperação de vigor ao descansar e a resistência a magia de sangue, e ajuda a reduzir a duração do envenenamento e de outros efeitos negativos.\\n\\nDiferente dos outros atributos, a Constituição não afeta os requisitos de equipamento.\r\n",
+   "source_sha256": "575c493025853c31dd03a76c70d701bc74f7d9882ba8e35a411aff5000c93590",
+   "text": "{color_white}Constituição{color_text}\\n\r\n{italic}{color_text_darker}Sua capacidade de aguentar. O atributo que decide se a exaustão vence ou se você ainda segue em frente.{regular}\\n\\n{color_text}É o atributo principal para o vigor e a vida ganhos por nível. Também melhora a recuperação de vigor ao descansar, aumenta a resistência a magia de sangue e ajuda a reduzir a duração do envenenamento e de outros efeitos negativos.\\n\\nDiferente dos outros atributos, a Constituição não afeta os requisitos de equipamento.\r\n",
    "translation_status": "translated"
   },
   "stats_evasion": {
@@ -5072,11 +5089,11 @@
    "translation_status": "translated"
   },
   "stats_evasion_desc": {
-   "origin": "ia:fase-2a",
-   "review_note": "Fase 2A (patch 1.0.6): original alterado; retradução por IA. Revisão humana pendente. Origem anterior: ia:lote-02.",
+   "origin": "ia:fase-2f",
+   "review_note": "Fase 2F (patch 1.0.7): original en revisado; retraduzido por IA (origem anterior: ia:fase-2a). Revisão humana pendente.",
    "review_status": "pending",
-   "source_sha256": "a9e58d707feb0c6271c904735d6b86bf4a585e4c3c0f16327f607a7b96b41b40",
-   "text": "{color_white}Esquiva{color_text}\\n\r\n{italic}{color_text_darker}Sua capacidade de evitar golpes. Quanto maior, mais seus inimigos acertam o vazio enquanto você só ri!{regular}\\n\\n{color_text}Reduz a chance de ser atingido por ataques corpo a corpo e à distância. Não protege contra magias.\\n\\nEsquiva base = Destreza x 2%\\n\r\nEsquiva máxima = 60%\r\n",
+   "source_sha256": "d6128770f7cd3aebe4453d3bec054e23888736c77dddf6c26d13de1e10a1f5d3",
+   "text": "{color_white}Esquiva{color_text}\\n\r\n{italic}{color_text_darker}Sua capacidade de evitar golpes. Quanto maior, mais seus inimigos acertam o vazio enquanto você só ri!{regular}\\n\\n{color_text}Reduz a chance de ser atingido por ataques corpo a corpo e à distância. Não protege contra magias.\\n\\nEsquiva base = Destreza x 2%\\n\r\nLimite máximo de esquiva = 60%\r\n",
    "translation_status": "translated"
   },
   "stats_exp": {
@@ -5223,11 +5240,12 @@
    "translation_status": "translated"
   },
   "stats_ranged_critical": {
-   "origin": "ia:lote-02",
-   "review_note": "qa-auto:lote-02 (l10n-validate sem erros/avisos; amostragem IA). Revisão humana pendente.",
+   "context": "Rótulo da ficha com valor alinhado à direita.",
+   "origin": "ia:fase-2f",
+   "review_note": "Fase 2F (1.0.7): rótulo encurtado por IA, porque o estúdio encurtou o mesmo rótulo no slot es (sinal de falta de espaço na ficha); origem anterior: ia:lote-02. Revisão humana pendente.",
    "review_status": "pending",
    "source_sha256": "5a7189a9b8112e658c40a4887c23e9061d13000923965fb8ea093155041688d1",
-   "text": "Chance de crítico (à distância){a:right}{color_white}%1%",
+   "text": "Crítico à distância{a:right}{color_white}%1%",
    "translation_status": "translated"
   },
   "stats_ranged_critical_desc": {
@@ -6711,11 +6729,11 @@
    "translation_status": "translated"
   },
   "stats_str_desc": {
-   "origin": "ia:fase-2a",
-   "review_note": "Fase 2A (patch 1.0.6): original alterado; retradução por IA. Revisão humana pendente. Origem anterior: ia:lote-02.",
+   "origin": "ia:fase-2f",
+   "review_note": "Fase 2F (patch 1.0.7): original en revisado; retraduzido por IA (origem anterior: ia:fase-2a). Revisão humana pendente.",
    "review_status": "pending",
-   "source_sha256": "2c2df16f09ca1300bcd2344f69f1d639da0e64c9324e36388a7ee71b3e4e4d99",
-   "text": "{color_white}Força{color_text}\\n\r\n{italic}{color_text_darker}Seu poder físico bruto. Também é o atributo que decide quem abre os potes de conserva.{regular}\\n\\n{color_text}Aumenta o dano das armas corpo a corpo baseadas em Força e contribui para a vida ganha por nível.\\n\\nMuitas armas e peças de armadura exigem uma Força mínima. Algumas armas se baseiam em Destreza, mas ainda exigem Força para serem equipadas.\r\n",
+   "source_sha256": "4e6e44015366292be4f26be9c02a51e858cf6b66d4d6da9e2821fe01416919a2",
+   "text": "{color_white}Força{color_text}\\n\r\n{italic}{color_text_darker}Seu poder físico bruto. Também é o atributo que decide quem abre os potes de conserva.{regular}\\n\\n{color_text}Aumenta o dano das armas corpo a corpo baseadas em Força e contribui para a vida ganha por nível.\\n\\nMuitas armas e peças de armadura exigem Força.\r\n",
    "translation_status": "translated"
   },
   "stats_total_damage": {
@@ -6728,11 +6746,11 @@
   },
   "stats_total_damage_desc": {
    "context": "Sharpness -> Afiação (provisório; propriedade de arma).",
-   "origin": "ia:fase-2a",
-   "review_note": "Fase 2A (patch 1.0.6): original alterado; retradução por IA. Revisão humana pendente. Origem anterior: ia:lote-02.",
+   "origin": "ia:fase-2f",
+   "review_note": "Fase 2F (patch 1.0.7): original en revisado; retraduzido por IA (origem anterior: ia:fase-2a). Revisão humana pendente.",
    "review_status": "pending",
-   "source_sha256": "abab8ff79c8f55694eb973cba074bc920d139d000503dde6a194bcc9ed8b44b9",
-   "text": "{color_white}Dano físico{color_text}\\n\r\n{italic}{color_text_darker}Quanto maior, mais os inimigos se arrependem de cruzar seu caminho!{regular}\\n\\n{color_text}Cada arma se baseia em Força ou em Destreza. O dano base também depende do dano da arma, do nível e de outros bônus.\\n\\nA Perfuração de armadura reduz a Armadura do inimigo antes do cálculo do dano.\\n\r\nA Afiação adiciona dano extra somente se o ataque penetrar a Armadura.\\n\\nChance base de acerto corpo a corpo = 100% - Esquiva do inimigo\r\n",
+   "source_sha256": "c8ac71ad5db8ee11f6f7d012e11f4d6c36539ea54ef15d5735fe9260ed8892b3",
+   "text": "{color_white}Dano físico{color_text}\\n\r\n{italic}{color_text_darker}Quanto maior, mais os inimigos se arrependem de cruzar seu caminho!{regular}\\n\\n{color_text}O dano base depende do dano da arma (cada arma se baseia em Força ou em Destreza), do nível e de outros bônus.\\n\\nA Perfuração de armadura reduz a Armadura do inimigo antes do cálculo do dano.\\n\r\nA Afiação adiciona dano extra somente se o ataque penetrar a Armadura.\\n\\nChance base de acerto corpo a corpo = 100% - Esquiva do inimigo\r\n",
    "translation_status": "translated"
   },
   "stats_wis": {
@@ -6744,11 +6762,11 @@
    "translation_status": "translated"
   },
   "stats_wis_desc": {
-   "origin": "ia:fase-2a",
-   "review_note": "Fase 2A (patch 1.0.6): original alterado; retradução por IA. Revisão humana pendente. Origem anterior: ia:lote-02.",
+   "origin": "ia:fase-2f",
+   "review_note": "Fase 2F (patch 1.0.7): original en revisado; retraduzido por IA (origem anterior: ia:fase-2a). Revisão humana pendente.",
    "review_status": "pending",
-   "source_sha256": "6054fe1677dfd2e1927b3343b4a730a3544943cfa324efaa282fd045a80331b2",
-   "text": "{color_white}Sabedoria{color_text}\\n\r\n{italic}{color_text_darker}A voz interior que diz \"talvez seja melhor não lamber esse cristal brilhante.\"{regular}\\n\\n{color_text}Aumenta a mana ganha por nível e a mana recuperada ao descansar. Melhora as resistências elementais e a veneno.\\n\\nMuitas armas e acessórios mágicos exigem Sabedoria.\\n\\nGanho de mana = 2 + (Sabedoria x 1)\\n\r\nResistência elemental = Sabedoria x 2\r\n",
+   "source_sha256": "994aa6d39ac999fea47d8b588adc5d011be048d6d9df93376c58f0040d13ea3d",
+   "text": "{color_white}Sabedoria{color_text}\\n\r\n{italic}{color_text_darker}A voz interior que diz \"talvez seja melhor não lamber esse cristal brilhante.\"{regular}\\n\\n{color_text}Aumenta a mana ganha por nível e a mana recuperada ao descansar. Melhora as resistências elementais e a veneno.\\n\\nMuitos acessórios mágicos exigem Sabedoria.\\n\\nGanho de mana = 2 + (Sabedoria x 1)\\n\r\nResistência elemental = Sabedoria x 2\r\n",
    "translation_status": "translated"
   },
   "stats_zeals": {
@@ -8523,6 +8541,18 @@
    "text": "Pular rodada",
    "translation_status": "translated"
   },
+  "tooltip_swap_weapons": {
+   "context": "Dica do botão de troca de arma (1.0.7).",
+   "origin": "ia:fase-2f",
+   "review_note": "Fase 2F (patch 1.0.7): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "5490a82d68b238125f79a85d3aa0854eaae77ca257080a879443243ff01e2cc8",
+   "terminology": [
+    "Swap Weapons -> Trocar de arma"
+   ],
+   "text": "Trocar de arma",
+   "translation_status": "translated"
+  },
   "tooltip_throw_item": {
    "origin": "ia:lote-01",
    "review_status": "pending",
@@ -8692,6 +8722,15 @@
    "review_status": "pending",
    "source_sha256": "928878ab5add0815296c8b7c856cb650d6ab2a9cd3113b47cef7e1613697a761",
    "text": "Nascidos da Pedra não podem usar armaduras.",
+   "translation_status": "translated"
+  },
+  "tutorial_swap_weapon": {
+   "context": "Dica do tutorial (1.0.7). Mesma construção de tutorial_two_active_skills_available.",
+   "origin": "ia:fase-2f",
+   "review_note": "Fase 2F (patch 1.0.7): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "3b594b2214d33cf5e5341c1d80050611d40386b6ec140acb7214538a61c20056",
+   "text": "Clique com o botão direito em um espaço de arma para trocar de arma.",
    "translation_status": "translated"
   },
   "tutorial_two_active_skills_available": {

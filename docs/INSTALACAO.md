@@ -56,6 +56,11 @@ desinstale-a antes de jogar e instale a
 [Beta 3](https://github.com/rogrillo/underkeep-ptbr/releases/tag/v0.1.0-beta.3), feita para a 1.0.6. Detalhes em
 [ATUALIZACAO_1.0.6.md](ATUALIZACAO_1.0.6.md).
 
+**Underkeep 1.0.7 (build 27294428):** a Beta 3 não é compatível com a versão 1.0.7 do jogo. Se ela estiver instalada,
+desinstale-a antes de jogar; o desinstalador dela continua funcionando depois da atualização. A Beta 4, feita para a
+1.0.7, está em preparação e ainda não foi publicada. Quando sair, o instalador dela também oferecerá remover a Beta 3.
+Detalhes em [ATUALIZACAO_1.0.7.md](ATUALIZACAO_1.0.7.md).
+
 ## Opções avançadas
 
 Execute pelo Prompt de Comando ou PowerShell, dentro da pasta extraída:

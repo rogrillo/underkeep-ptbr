@@ -4,6 +4,45 @@ Histórico de mudanças por versão do Underkeep PT-BR. Notas para jogadores: [R
 
 ## [Não lançado]
 
+Versão candidata **0.1.0-beta.4**, para o **Underkeep 1.0.7** (Steam build 27294428). **Ainda não publicada e ainda
+sem playtest.**
+
+### Adaptação ao Underkeep 1.0.7
+
+A Beta 3 continua disponível, mas só funciona no Underkeep 1.0.6 (build 26770834).
+
+- **Build 27294428:** `project.json` com o SHA-256 do executável e das tabelas de texto `en`/`es` da 1.0.7, conferidos
+  contra o inventário e o disco. Os formatos não mudaram: 107/107 `.rfile` e 22/22 `.db` com round-trip byte a byte.
+- **Catálogo** atualizado para 5.801 de 5.801 textos traduzíveis (interface 1.108, diálogos e narrativa 3.537, itens
+  843, habilidades 313):
+  - 5 entradas novas: troca de arma (dica, comando e tutorial), dano adicional contra mortos-vivos e o rótulo Brenna
+    no mapa;
+  - 248 entradas retraduzidas porque o inglês mudou (238 de diálogos e narrativa, 10 de interface, entre elas o
+    tooltip de Constituição, que voltou a ter título);
+  - 252 entradas com mudança só de forma no inglês: tradução conferida e mantida, hash atualizado;
+  - 2 rótulos de crítico na ficha encurtados porque o espanhol encurtou;
+  - 7 exceções `LENGTH_OVER_SLOT` justificadas onde o espanhol encurtou e o texto PT não mudou;
+  - as entradas novas e alteradas aguardam revisão humana.
+- **Exceção `MISSING_IN_REFERENCE`** (ADR-003): mantém traduzido um ID que sumiu do inglês por defeito de marcação, mas
+  continua no espanhol e no jogo (`lantern_finale_paladin_03`). O validador confere a entrada contra o texto do slot
+  e emite o aviso `REFERENCE_GAP`; `compare_builds.py` a conta à parte.
+- **Novos avisos** `SLOT_ADDITION_OBSOLETE` e `REFERENCE_GAP_OBSOLETE`, e o erro `REFERENCE_GAP_INVALID`.
+- Os 5 acréscimos ao slot da Beta 3 (`MISSING_IN_SLOT`) existem no espanhol da 1.0.7 e voltaram a ser substituições
+  comuns. O pack-sombra da 1.0.7 tem 0 acréscimos.
+- **Instalador** `0.1.0-beta.4`: recusa builds diferentes de 27294428, inclusive a 1.0.6; com a Beta 3 instalada,
+  oferece removê-la antes de instalar. `LEIA-ME.txt` dos dois pacotes explica a atualização.
+- **`VERSAO.txt`** diz que esta versão ainda não teve playtest.
+- **Testes novos** (`tests/test_update_from_beta3.py`): lacunas na referência, exceções obsoletas, migração Beta 3 →
+  Beta 4 com jogo e Documentos sintéticos, e validação do catálogo contra a instalação 1.0.7 real (só leitura).
+- **Validação** ([docs/VALIDACAO_BETA4.md](docs/VALIDACAO_BETA4.md)): suíte 235 aprovados e 3 pulados; testes de
+  fumaça Windows 18/18 e Steam Deck 14/14; migração simulada com os executáveis reais da Beta 3 e da Beta 4. Playtest
+  e CI pendentes.
+- **Documentação:** nota para jogadores da Beta 3 ([docs/ATUALIZACAO_1.0.7.md](docs/ATUALIZACAO_1.0.7.md)), README,
+  notas de versão, glossário (adições da Fase 2F), guia de desenvolvimento, ADR-003, modelos de issue e rascunho da
+  GitHub Release (`release/GITHUB_RELEASE_v0.1.0-beta.4.md`).
+
+### Documentação publicada após a Beta 3
+
 - Documentação atualizada para a Beta 3 publicada: README (status, download, plataformas, aviso de compatibilidade),
   notas de versão, nota de atualização da 1.0.6, guia de instalação e validação da Beta 3.
 - Texto publicado da GitHub Release da Beta 3 registrado em `release/GITHUB_RELEASE_v0.1.0-beta.3.md`.

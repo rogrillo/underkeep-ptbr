@@ -16,6 +16,9 @@ Classificação por entrada (referência editorial ``en``; slot físico ``es``):
 ``moved``          mesmo ID passou de uma categoria para outra
 ``renamed``        ID removido cujo texto en reaparece idêntico em um ID novo
 
+No catálogo, uma entrada cujo ID saiu da referência é ``orphaned``, exceto quando tem a exceção
+``MISSING_IN_REFERENCE`` (Fase 2F): aí ela é contada em ``reference_gap``.
+
 Mudanças estruturais (versão DfT, ordem dos IDs, tokens protegidos, cobertura do slot) e o estado do
 catálogo PT-BR (preservadas, a revisar, a traduzir, órfãs) também são relatados.
 
@@ -170,6 +173,7 @@ class CatalogState:
     preserved: list[str] = field(default_factory=list)
     needs_review: list[str] = field(default_factory=list)
     orphaned: list[str] = field(default_factory=list)
+    reference_gap: list[str] = field(default_factory=list)
     to_translate: list[str] = field(default_factory=list)
     baseline_mismatch: list[str] = field(default_factory=list)
 
@@ -182,7 +186,8 @@ def catalog_state(category: str, catalog: Mapping[str, Any], old_en: Extract, ne
         if entry_id in old_en.texts and text_sha256(old_en.texts[entry_id]) != source:
             state.baseline_mismatch.append(entry_id)
         if entry_id not in new_en.texts:
-            state.orphaned.append(entry_id)
+            gap = any(x.get("code") == "MISSING_IN_REFERENCE" for x in entry.get("exceptions", []))
+            (state.reference_gap if gap else state.orphaned).append(entry_id)
         elif text_sha256(new_en.texts[entry_id]) == source:
             state.preserved.append(entry_id)
         else:
@@ -218,14 +223,16 @@ def compare(old_root: Path, new_root: Path, l10n_root: Path, categories: Iterabl
                   "added": len(d.added), "removed": len(d.removed), "changed": len(d.changed),
                   "slot_only": len(d.slot_only), "token_changes": len(d.token_changes),
                   "catalog_entries": s.entries, "preserved": len(s.preserved), "needs_review": len(s.needs_review),
-                  "orphaned": len(s.orphaned), "to_translate": len(s.to_translate),
+                  "orphaned": len(s.orphaned), "reference_gap": len(s.reference_gap),
+                  "to_translate": len(s.to_translate),
                   "baseline_mismatch": len(s.baseline_mismatch)}
         totals.update(counts)
         report_categories[category] = {
             "counts": counts,
             "added": d.added, "removed": d.removed, "changed": d.changed, "slot_only": d.slot_only,
             "token_changes": d.token_changes, "structural": d.structural,
-            "catalog": {"needs_review": s.needs_review, "orphaned": s.orphaned, "to_translate": s.to_translate,
+            "catalog": {"needs_review": s.needs_review, "orphaned": s.orphaned,
+                        "reference_gap": s.reference_gap, "to_translate": s.to_translate,
                         "baseline_mismatch": s.baseline_mismatch},
             "dft_version": {"old": old[category].dft_version, "new": new[category].dft_version},
             "source_sha256": {"old_en": old[category].source_sha256, "new_en": new[category].source_sha256},
@@ -242,7 +249,8 @@ def summary_lines(report: Mapping[str, Any]) -> list[str]:
              f"Entradas en: {t['old_entries']} -> {t['new_entries']} (novas {t['added']}, removidas {t['removed']}, "
              f"alteradas {t['changed']}, só slot es {t['slot_only']}, tokens alterados {t['token_changes']})",
              f"Catálogo PT-BR: {t['catalog_entries']} entradas; preservadas {t['preserved']}, a revisar "
-             f"{t['needs_review']}, órfãs {t['orphaned']}, a traduzir {t['to_translate']}",
+             f"{t['needs_review']}, órfãs {t['orphaned']}, sem referência (exceção) {t['reference_gap']}, "
+             f"a traduzir {t['to_translate']}",
              f"Movidas: {len(report['moved'])}; renomeadas: {len(report['renamed'])}"]
     for category, data in report["categories"].items():
         c = data["counts"]

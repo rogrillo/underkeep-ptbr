@@ -12,13 +12,16 @@ habilidades e interface.
 > **comprado na Steam**. Nenhum arquivo do jogo é distribuído aqui. Veja o [aviso legal](AVISO_LEGAL.md).
 
 > [!IMPORTANT]
-> **Underkeep 1.0.6:** use a **[Beta 3](https://github.com/rogrillo/underkeep-ptbr/releases/tag/v0.1.0-beta.3)**,
-> feita para a build 26770834. A Beta 2 só funciona na build 26592006 (Underkeep 1.0.5). Se você usa a Beta 2:
+> **Underkeep 1.0.7:** a [Beta 3](https://github.com/rogrillo/underkeep-ptbr/releases/tag/v0.1.0-beta.3) foi feita
+> para a versão 1.0.6 (build 26770834) e **não é compatível com a atualização 1.0.7** (build 27294428). Se ela
+> estiver instalada:
 > 1. feche o jogo;
-> 2. desinstale a Beta 2 antes de jogar a 1.0.6;
-> 3. instale a Beta 3. O instalador da Beta 3 também oferece remover a Beta 2.
+> 2. **desinstale a Beta 3 antes de jogar a 1.0.7**. O desinstalador dela continua funcionando depois da atualização;
+> 3. aguarde a Beta 4, feita para a 1.0.7, que está **em preparação e ainda não foi publicada**. O instalador da Beta 4
+>    também oferecerá remover a Beta 3.
 >
 > Os instaladores continuam recusando builds incompatíveis. Detalhes em
+> [docs/ATUALIZACAO_1.0.7.md](docs/ATUALIZACAO_1.0.7.md). Histórico da 1.0.6:
 > [docs/ATUALIZACAO_1.0.6.md](docs/ATUALIZACAO_1.0.6.md).
 
 **Ir direto para:** [Screenshots](#screenshots) · [Download](#download) · [Instalar no Windows](#instalação-no-windows) ·
@@ -60,6 +63,7 @@ Rake in Grass e não são cobertas pelas licenças deste projeto.</sub>
 |---|---|
 | Versão da tradução | **0.1.0-beta.3**, publicada em 19/11/2026 como *pre-release* ([baixar](https://github.com/rogrillo/underkeep-ptbr/releases/tag/v0.1.0-beta.3)) |
 | Versão do jogo | **Underkeep 1.0.6**, Steam build **26770834**. Outras builds são recusadas pelo instalador |
+| Próxima versão | **0.1.0-beta.4**, para o **Underkeep 1.0.7** (build 27294428), **em preparação e ainda não publicada**. 5.801 de 5.801 textos traduzíveis; testes automatizados aprovados; playtest ainda pendente ([detalhes](docs/VALIDACAO_BETA4.md)) |
 | Cobertura | **5.796 de 5.796** entradas traduzíveis identificadas (100%) |
 | Revisão editorial | **em andamento**: a tradução está completa, mas a revisão humana e o playtest de todos os caminhos ainda não terminaram |
 | Plataformas | Windows e Steam Deck: instalação e jogo testados pelo mantenedor ([detalhes](#plataformas)) |
@@ -149,7 +153,8 @@ O desinstalador remove só a pasta criada pelo instalador, depois de conferir qu
 original volta a funcionar.
 
 > **Quando a Steam atualizar o Underkeep, desinstale a tradução** e aguarde uma versão compatível. A tradução
-> instalada contém uma cópia dos dados da versão anterior do jogo.
+> instalada contém uma cópia dos dados da versão anterior do jogo. Isso vale para a Beta 3 com o Underkeep 1.0.7:
+> veja [docs/ATUALIZACAO_1.0.7.md](docs/ATUALIZACAO_1.0.7.md).
 
 ## Limitações conhecidas
 

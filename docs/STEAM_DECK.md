@@ -1,6 +1,9 @@
 # Steam Deck / SteamOS — instalação, funcionamento e playtest
 
-> **Situação (19/11/2026)**
+> **Situação (12/12/2026)**
+> - **beta.4 (Underkeep 1.0.7), em preparação e ainda não publicada:** o pacote passou nos testes automáticos (14/14),
+>   com o pack instalado idêntico ao do Windows. **Playtest no Steam Deck pendente** (ver
+>   [VALIDACAO_BETA4.md](VALIDACAO_BETA4.md)).
 > - **beta.3 (Underkeep 1.0.6): instalação e jogo traduzido aprovados no Steam Deck** (playtest do mantenedor; ver
 >   [VALIDACAO_BETA3.md](VALIDACAO_BETA3.md)).
 > - **beta.2, pacote `…-SteamDeck.zip` com janela de instalação: aprovada no Steam Deck** (playtest do mantenedor).
@@ -10,7 +13,8 @@
 >   preciso `sudo` nem instalar Python. Detalhes em [VALIDACAO_BETA2.md](VALIDACAO_BETA2.md).
 > - **beta.1, pelo terminal: aprovada no Steam Deck.** A instalação usou o Python 3.14 do SteamOS e
 >   `python3 -m ukloc.installer`.
-> - Compatibilidade comprovada só com a **build Steam 26592006**. Outras distribuições Linux não foram testadas.
+> - Compatibilidade comprovada em playtest com as builds Steam **26592006** (beta.1 e beta.2) e **26770834** (beta.3).
+>   Outras distribuições Linux não foram testadas.
 
 ## 1. Para jogadores
 
