@@ -2,8 +2,9 @@
 
 Nota para quem usa a **Underkeep PT-BR v0.1.0-beta.3**.
 
-> **A Beta 4, feita para o Underkeep 1.0.7, está em preparação e ainda não foi publicada.** Quando ela sair, estará
-> em [Releases](https://github.com/rogrillo/underkeep-ptbr/releases). Até lá, jogue a 1.0.7 sem a tradução.
+> **A Beta 4, compatível com o Underkeep 1.0.7, já está disponível:**
+> [Underkeep PT-BR v0.1.0-beta.4](https://github.com/rogrillo/underkeep-ptbr/releases/tag/v0.1.0-beta.4).
+> Ela ainda não teve playtest no jogo; veja a seção [Beta 4](#beta-4-para-o-underkeep-107).
 
 ## O que aconteceu
 
@@ -24,7 +25,8 @@ A tradução instalada é uma cópia completa dos dados do jogo da versão 1.0.6
 `Documentos\Underkeep\mods\base`. O jogo carrega essa pasta no lugar dos arquivos originais. Depois da atualização,
 ela pode esconder o conteúdo novo da 1.0.7 ou causar falhas. **Jogar a 1.0.7 com a Beta 3 instalada não foi testado.**
 
-**Desinstale a Beta 3 antes de jogar a versão 1.0.7:**
+**Não jogue a 1.0.7 com a Beta 3 instalada.** O caminho mais simples é instalar a Beta 4 (seção abaixo): o
+instalador dela oferece remover a Beta 3. Se preferir remover a Beta 3 antes, ou se não for instalar a Beta 4:
 
 1. Feche o Underkeep.
 2. Remova a tradução:
@@ -43,19 +45,20 @@ Steam Deck. Se o jogo mudou desde a instalação, aparece o aviso "O jogo mudou 
 ## Se você ainda não tinha instalado
 
 O instalador da Beta 3 **recusa** a build 27294428 e não altera nada. A mensagem será "versão do jogo não suportada".
-Isso é esperado: aguarde a Beta 4.
+Isso é esperado: use a Beta 4.
 
-## Beta 4 para o Underkeep 1.0.7 (em preparação)
+## Beta 4 para o Underkeep 1.0.7
 
-A **v0.1.0-beta.4** foi preparada para a build 27294428:
+A **[v0.1.0-beta.4](https://github.com/rogrillo/underkeep-ptbr/releases/tag/v0.1.0-beta.4)** foi publicada em
+12/12/2026, como *pre-release*, para a build 27294428:
 - 5.801 de 5.801 textos traduzíveis identificados;
 - textos novos traduzidos e textos alterados pela revisão do inglês revisados;
 - o instalador reconhece só a build 27294428 e recusa as outras, inclusive a 1.0.6.
 
-Os testes automatizados e de instalação foram aprovados. **O playtest no jogo ainda não foi feito.** O que foi e o
+Os testes automatizados, de instalação e o CI foram aprovados. **O playtest no jogo ainda não foi feito**: relatos de
+problemas são bem-vindos. O que foi e o
 que não foi validado está em [VALIDACAO_BETA4.md](VALIDACAO_BETA4.md).
 
-Quando ela for publicada:
 1. Feche o jogo.
 2. Baixe o ZIP da sua plataforma na página da release e confira o SHA-256.
 3. Execute o instalador da Beta 4:

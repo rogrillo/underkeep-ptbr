@@ -1,7 +1,8 @@
-# Validação da v0.1.0-beta.4 (candidata)
+# Validação da v0.1.0-beta.4
 
-Registro consolidado em 12/12/2026. A versão **ainda não foi publicada** e **ainda não teve playtest**. Os pacotes
-candidatos validados aqui são:
+Registro consolidado em 12/12/2026. A versão foi **publicada em 12/12/2026** como *pre-release*
+([página da release](https://github.com/rogrillo/underkeep-ptbr/releases/tag/v0.1.0-beta.4)), com os mesmos pacotes
+validados aqui, **sem playtest no jogo** (seção 5):
 - `Underkeep-PTBR-v0.1.0-beta.4-Windows.zip`, SHA-256 `03f603fa…9ce3`;
 - `Underkeep-PTBR-v0.1.0-beta.4-SteamDeck.zip`, SHA-256 `cccb1ef9…44fe`.
 
@@ -12,7 +13,7 @@ Os tipos de evidência:
 - **Automático local:** testes `pytest`, testes de fumaça e simulações com os executáveis empacotados, na máquina de
   desenvolvimento (Windows 11, Python 3.13). O jogo instalado foi só lido, e todas as pastas Documentos usadas eram
   sintéticas.
-- **CI:** GitHub Actions. Só roda depois do push da branch, então **ainda não há resultado** para esta versão.
+- **CI:** GitHub Actions do Pull Request #4 (seção 3).
 
 A versão visa **somente a build Steam 27294428** (Underkeep 1.0.7). O instalador recusa outras builds, inclusive a
 26770834 (1.0.6).
@@ -48,7 +49,8 @@ O pack-sombra da Beta 3 não foi reaproveitado: a Beta 4 gera um pack novo a par
 | `Underkeep-PTBR-v0.1.0-beta.4-Windows.zip` | **18/18** verificações (`scripts/smoke_test_release.py`): executável sem Python no PATH, detecção, bloqueios (versão incompatível, pasta inexistente, sem Documentos, `mods/base` desconhecido), instalação, aviso de outro mod, duplicata recusada, status, desinstalação adulterada recusada, desinstalação, jogo preservado |
 | `Underkeep-PTBR-v0.1.0-beta.4-SteamDeck.zip` | **14/14** verificações (`scripts/smoke_test_steamdeck.py`); pack instalado **idêntico hash a hash** ao do instalador Windows |
 | Conteúdo dos pacotes | auditoria automática do `build_release.py` aprovada: nenhum arquivo do jogo, versão `0.1.0-beta.4` em `VERSAO.txt` e `LEIA-ME.txt` |
-| Suíte `pytest` | **235 aprovados, 3 pulados, 0 falhas.** Os pulados exigem links simbólicos ou `unzip` do Linux |
+| Suíte `pytest` local | **235 aprovados, 3 pulados, 0 falhas.** Os pulados exigem links simbólicos ou `unzip` do Linux |
+| CI (GitHub Actions), [execução 49019066165](https://github.com/rogrillo/underkeep-ptbr/actions/runs/49019066165), commit `ffcebed` (PR #4) | **aprovado** nos três jobs: `tests (3.11)` e `tests (3.13)` no Windows, 235 aprovados e 3 pulados cada; `linux`, 236 aprovados e 2 pulados. O push da branch (execução 49019039701) também passou |
 
 ### Atualização com a Beta 3 instalada
 
@@ -94,5 +96,22 @@ aberto e builds diferentes de 27294428.
     encurtou e a fala com lacuna na referência.
   - Outras 252 entradas tiveram o inglês alterado só na forma (pontuação, maiúsculas, retoques). O texto PT foi
     conferido e mantido; só o hash da referência foi atualizado.
-- **CI** da branch `update/underkeep-1.0.7`, depois do push.
 - Todos os caminhos narrativos e finais; Windows 10 e distribuições Linux além do SteamOS.
+
+## 6. Publicação
+
+| Verificação | Resultado |
+|---|---|
+| Merge | PR #4 no commit `aaf1ff08b0cb2369e5a2a5e0fa7655fa1cdfd212` da `main`, com a mesma árvore de `ffcebed` (o commit aprovado no CI) |
+| Tag | `v0.1.0-beta.4` → `aaf1ff0` |
+| Release | publicada em 12/12/2026 (16:58, horário de Brasília) como *pre-release*, não rascunho; página acessível sem login |
+| Assets | 4: os dois ZIPs e os dois `.sha256`. Baixados da página pública: `sha256sum -c` OK e idênticos byte a byte aos pacotes validados acima |
+| Arquivos do jogo nos pacotes | nenhum: só `.exe` do instalador, `.json`, `.py`, `.sh` e `.txt`; nenhum arquivo com hash igual ao de um arquivo da instalação 1.0.7 |
+
+| Arquivo | SHA-256 |
+|---|---|
+| `Underkeep-PTBR-v0.1.0-beta.4-Windows.zip` | `03f603fa04604f6af535909b1cbf28b88c5603897c52e8dbcd44b93d47879ce3` |
+| `Underkeep-PTBR-v0.1.0-beta.4-SteamDeck.zip` | `cccb1ef9632ca22fcdd3f4ee7561962a5019ba7ea304fe4f6e52fc9d3a1f44fe` |
+
+A Beta 4 foi publicada **sem playtest e sem a revisão humana** das entradas novas e alteradas, por decisão do
+mantenedor. As pendências da seção 5 continuam valendo.

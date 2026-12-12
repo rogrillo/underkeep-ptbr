@@ -1,7 +1,7 @@
 # Steam Deck / SteamOS — instalação, funcionamento e playtest
 
 > **Situação (12/12/2026)**
-> - **beta.4 (Underkeep 1.0.7), em preparação e ainda não publicada:** o pacote passou nos testes automáticos (14/14),
+> - **beta.4 (Underkeep 1.0.7), publicada em 12/12/2026:** o pacote passou nos testes automáticos (14/14),
 >   com o pack instalado idêntico ao do Windows. **Playtest no Steam Deck pendente** (ver
 >   [VALIDACAO_BETA4.md](VALIDACAO_BETA4.md)).
 > - **beta.3 (Underkeep 1.0.6): instalação e jogo traduzido aprovados no Steam Deck** (playtest do mantenedor; ver
