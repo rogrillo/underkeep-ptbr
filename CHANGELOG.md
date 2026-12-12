@@ -4,8 +4,16 @@ Histórico de mudanças por versão do Underkeep PT-BR. Notas para jogadores: [R
 
 ## [Não lançado]
 
-Versão candidata **0.1.0-beta.4**, para o **Underkeep 1.0.7** (Steam build 27294428). **Ainda não publicada e ainda
-sem playtest.**
+- Documentação atualizada para a Beta 4 publicada: README (status, compatibilidade, plataformas e download), notas de
+  versão, nota de atualização da 1.0.7, guia de instalação, guia do Steam Deck e validação da Beta 4 (publicação, CI
+  e hashes conferidos na página da release).
+- Texto publicado da GitHub Release da Beta 4 registrado em `release/GITHUB_RELEASE_v0.1.0-beta.4.md`.
+
+## [0.1.0-beta.4] — 12/12/2026
+
+Compatível com o **Underkeep 1.0.7** (Steam build 27294428). Publicada como *pre-release*:
+[página da release](https://github.com/rogrillo/underkeep-ptbr/releases/tag/v0.1.0-beta.4). **Ainda sem playtest no
+Underkeep 1.0.7**: foi publicada com os testes automatizados, de instalação e o CI aprovados.
 
 ### Adaptação ao Underkeep 1.0.7
 
@@ -35,8 +43,9 @@ A Beta 3 continua disponível, mas só funciona no Underkeep 1.0.6 (build 267708
 - **Testes novos** (`tests/test_update_from_beta3.py`): lacunas na referência, exceções obsoletas, migração Beta 3 →
   Beta 4 com jogo e Documentos sintéticos, e validação do catálogo contra a instalação 1.0.7 real (só leitura).
 - **Validação** ([docs/VALIDACAO_BETA4.md](docs/VALIDACAO_BETA4.md)): suíte 235 aprovados e 3 pulados; testes de
-  fumaça Windows 18/18 e Steam Deck 14/14; migração simulada com os executáveis reais da Beta 3 e da Beta 4. Playtest
-  e CI pendentes.
+  fumaça Windows 18/18 e Steam Deck 14/14; migração simulada com os executáveis reais da Beta 3 e da Beta 4; CI do PR #4
+  aprovado no commit `ffcebed` (Windows 3.11 e 3.13: 235 aprovados e 3 pulados cada; Linux: 236 aprovados e 2
+  pulados). Playtest pendente.
 - **Documentação:** nota para jogadores da Beta 3 ([docs/ATUALIZACAO_1.0.7.md](docs/ATUALIZACAO_1.0.7.md)), README,
   notas de versão, glossário (adições da Fase 2F), guia de desenvolvimento, ADR-003, modelos de issue e rascunho da
   GitHub Release (`release/GITHUB_RELEASE_v0.1.0-beta.4.md`).

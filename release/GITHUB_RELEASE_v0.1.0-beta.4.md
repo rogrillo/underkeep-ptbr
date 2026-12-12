@@ -1,11 +1,10 @@
 <!--
-RASCUNHO do texto da GitHub Release v0.1.0-beta.4. AINDA NÃO PUBLICADA.
-Título sugerido: Underkeep PT-BR v0.1.0-beta.4 — Compatibilidade com Underkeep 1.0.7. Tag: v0.1.0-beta.4 (a criar
-pelo mantenedor no commit do merge). Publicar como pre-release.
+Texto da GitHub Release v0.1.0-beta.4, publicada em 12/12/2026 (16:58, horário de Brasília) como pre-release.
+Título: Underkeep PT-BR v0.1.0-beta.4 - Compatibilidade com Underkeep 1.0.7. Tag: v0.1.0-beta.4 (commit aaf1ff0).
 Assets: Underkeep-PTBR-v0.1.0-beta.4-Windows.zip, Underkeep-PTBR-v0.1.0-beta.4-Windows.zip.sha256,
 Underkeep-PTBR-v0.1.0-beta.4-SteamDeck.zip e Underkeep-PTBR-v0.1.0-beta.4-SteamDeck.zip.sha256.
-A seção "Compatibilidade" diz que o playtest não foi feito. Se ele for feito antes da publicação, ajuste-a ao que foi
-realmente testado. Depois da publicação, troque este comentário pelo registro do que foi publicado, como na Beta 3.
+Texto conferido com a página da release: idêntico ao publicado (fim de linha normalizado para LF).
+Publicada sem playtest no Underkeep 1.0.7, como diz a seção "Compatibilidade".
 Este comentário não faz parte do texto publicado.
 -->
 

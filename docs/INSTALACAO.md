@@ -1,16 +1,18 @@
 # Instalação e desinstalação — Underkeep PT-BR
 
-Guia para jogadores no **Windows 10/11 (64 bits)**. No Windows 11, a Beta 3 teve instalação e jogo traduzido testados
-no Underkeep 1.0.6; a desinstalação com retorno ao espanhol foi validada na Beta 2. O Windows 10 não foi testado. Para o
-**Steam Deck**, use o pacote `…-SteamDeck.zip` e o guia [STEAM_DECK.md](STEAM_DECK.md), também testado no aparelho.
-Resultados: [VALIDACAO_BETA3.md](VALIDACAO_BETA3.md); histórico da Beta 2: [VALIDACAO_BETA2.md](VALIDACAO_BETA2.md).
+Guia para jogadores no **Windows 10/11 (64 bits)**. A Beta 4, para o Underkeep 1.0.7, passou nos testes automáticos
+de instalação, atualização e desinstalação, mas **ainda não teve playtest**. No Windows 11, a Beta 3 teve instalação e
+jogo traduzido testados no Underkeep 1.0.6; a desinstalação com retorno ao espanhol foi validada na Beta 2. O Windows
+10 não foi testado. Para o **Steam Deck**, use o pacote `…-SteamDeck.zip` e o guia [STEAM_DECK.md](STEAM_DECK.md).
+Resultados: [VALIDACAO_BETA4.md](VALIDACAO_BETA4.md); histórico: [VALIDACAO_BETA3.md](VALIDACAO_BETA3.md) e
+[VALIDACAO_BETA2.md](VALIDACAO_BETA2.md).
 
 ## Antes de começar
 
 - Tenha o Underkeep instalado pela Steam, na build suportada pela versão da tradução (veja `VERSAO.txt` no ZIP).
 - Abra o jogo **uma vez** e feche-o. Isso cria a pasta `Documentos\Underkeep`.
 - Deixe ~800 MB livres no disco da pasta Documentos e no disco da pasta temporária do Windows.
-- Confira o download: no PowerShell, `Get-FileHash .\Underkeep-PTBR-v0.1.0-beta.3-Windows.zip -Algorithm SHA256` deve
+- Confira o download: no PowerShell, `Get-FileHash .\Underkeep-PTBR-v0.1.0-beta.4-Windows.zip -Algorithm SHA256` deve
   mostrar o mesmo valor do arquivo `.sha256` publicado junto com a release.
 
 ## Instalar
@@ -56,10 +58,10 @@ desinstale-a antes de jogar e instale a
 [Beta 3](https://github.com/rogrillo/underkeep-ptbr/releases/tag/v0.1.0-beta.3), feita para a 1.0.6. Detalhes em
 [ATUALIZACAO_1.0.6.md](ATUALIZACAO_1.0.6.md).
 
-**Underkeep 1.0.7 (build 27294428):** a Beta 3 não é compatível com a versão 1.0.7 do jogo. Se ela estiver instalada,
-desinstale-a antes de jogar; o desinstalador dela continua funcionando depois da atualização. A Beta 4, feita para a
-1.0.7, está em preparação e ainda não foi publicada. Quando sair, o instalador dela também oferecerá remover a Beta 3.
-Detalhes em [ATUALIZACAO_1.0.7.md](ATUALIZACAO_1.0.7.md).
+**Underkeep 1.0.7 (build 27294428):** a Beta 3 não é compatível com a versão 1.0.7 do jogo. Use a
+[Beta 4](https://github.com/rogrillo/underkeep-ptbr/releases/tag/v0.1.0-beta.4), feita para a 1.0.7: o instalador dela
+oferece remover a Beta 3 antes de instalar. Se preferir, desinstale a Beta 3 antes; o desinstalador dela continua
+funcionando depois da atualização. Detalhes em [ATUALIZACAO_1.0.7.md](ATUALIZACAO_1.0.7.md).
 
 ## Opções avançadas
 
