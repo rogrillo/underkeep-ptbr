@@ -365,3 +365,16 @@ Lady Puffella, Sir Moldsworth, Arachneira, Maxi Nunik.
 | Melee / Ranged critical hit chance | Chance de crítico corpo a corpo / à distância | Linhas de atributo do item |
 | Armor Piercing | Perfuração de armadura | Já usado em `item_info_part_damage4` |
 | Tavern (rótulo do mapa) | Taverna | Demais rótulos do mapa são nomes próprios (Aldren, Barlo, Ronan, Khelebar) |
+
+## Adições da Fase 2F — patch 1.0.7 (provisórios)
+
+| Original (EN) | PT-BR | Observação |
+|---|---|---|
+| Swap Weapons (dica do botão) | Trocar de arma | `tooltip_swap_weapons` |
+| Swap Weapons (lista de comandos) | Trocar de arma (herói) | `control_swap_weapons`; o qualificador segue os demais comandos do herói |
+| Dica do tutorial da troca de arma | Clique com o botão direito em um espaço de arma para trocar de arma. | Mesma construção de `tutorial_two_active_skills_available` |
+| undead (linha de dano adicional do item) | Causa %1 de dano adicional a mortos-vivos. | Padrão de `item_info_part_damage_up_to_animals`; "mortos-vivos" como no resto do jogo |
+| Melee / Ranged critical (rótulo da ficha) | Crítico corpo a corpo / Crítico à distância | Rótulos curtos: o `es` da 1.0.7 encurtou a linha. A forma longa "Chance de crítico…" continua nas linhas de item |
+| Endurance (título do tooltip) | Constituição | O `en` voltou a ter o título; a tradução também (pendência da Fase 2A resolvida) |
+| Brenna (rótulo do mapa) | Brenna | Nome próprio, como os demais rótulos do mapa |
+| mushroom men / the colony / soul warden / the void (texto corrido) | homens-cogumelo / a colônia / guardião das almas / o vazio | A revisão do `en` da 1.0.7 passou esses termos para minúscula no texto corrido; o PT acompanha. Maiúscula só em títulos e nomes de item, missão ou classe (ex.: Invocador do Vazio) |

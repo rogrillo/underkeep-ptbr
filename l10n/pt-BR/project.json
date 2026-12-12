@@ -1,21 +1,21 @@
 {
  "expected": {
-  "exe_sha256": "556f696519db3a948f1ef1f37e4fdc23293c330d00d93399380dd2c3606055ba",
+  "exe_sha256": "97d0124cdc079fc206d439935941a959c75ae29fcad4482abe759ca7f1ddbc15",
   "files": {
    "_rfile.db": "1f630d5dc9ed0cebed849f79a1c17527e210f510c3aa9abe133592b03a59f676",
-   "text_text_common_en.txt.rfile": "713a35563472556ae64cd5fc48024f310536e9afca9dd5e91e8de9d5a45ac93b",
-   "text_text_common_es.txt.rfile": "a8c073d3e2a130c29936fcafa99b8f3017da82bdd56048c82a462577d6817ac0",
-   "text_text_game_en.txt.rfile": "a48e7ecf56259e4095beb85cc9ad0c06bbf1f4f3a75798a9d293f13e69666b34",
-   "text_text_game_es.txt.rfile": "f5d1980da4e46ecbdc9aa1ffc7ef790a7cbe6ef61fe81c5cdc50a59144ed8f6f",
+   "text_text_common_en.txt.rfile": "02967fdb2da4e54c583d1f7db20d3993f762bcc8bcd29778898d8e57238a8010",
+   "text_text_common_es.txt.rfile": "b6d9c29577f8959d875efe3f3f49b3db71c1829964194c16b485581790a06759",
+   "text_text_game_en.txt.rfile": "66ff6cebea144806e2b5ab28825211b3b93299187c4094d5c64736ac589fbfd2",
+   "text_text_game_es.txt.rfile": "4fb08a32f225a35d4889fd5c0384a2b6a5fb87c6aeddf8179d4081d1191a8dda",
    "text_text_items_en.txt.rfile": "de0437c114743333f2405919064ef97813d256b9bc8e64a5931ead7419d8627f",
-   "text_text_items_es.txt.rfile": "38d42e1853c3419ccd601e1deac7c3864e84eba2d7c5d365e6692077d3891d0c",
+   "text_text_items_es.txt.rfile": "349124b03d7b859ba2d37f13f9ffc8b1bc83f583817e815f4211ada96453e82b",
    "text_text_skills_en.txt.rfile": "4eb743c1ba2fc3966e833e9dba8585348635073c87f82029f52fad3ef8687db8",
-   "text_text_skills_es.txt.rfile": "ee9f69d12f492ce522ee5f8eb5e0511ad58b2fb1c13748033a6bdd3f1252d823"
+   "text_text_skills_es.txt.rfile": "f01fe0ec3934a6b5e9e5d5b6591ae595566d64ba0798e2896c5ad8be3d47323b"
   },
-  "game_build": "26770834"
+  "game_build": "27294428"
  },
  "locale": "pt-BR",
- "notes": "Hashes da build Steam 26770834. Qualquer divergência (atualização do jogo) bloqueia o build até revisão.",
+ "notes": "Hashes da build Steam 27294428 (Underkeep 1.0.7). Qualquer divergência (atualização do jogo) bloqueia o build até revisão.",
  "pack": "base",
  "reference_language": "en",
  "schema": "ukloc.l10n.project/1",

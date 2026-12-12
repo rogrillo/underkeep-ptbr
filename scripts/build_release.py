@@ -243,7 +243,7 @@ def assemble(exes: dict[str, Path]) -> Path:
     readme = readme.replace("{VERSION}", VERSION).replace("{BUILD}", str(project.expected_build))
     (stage / "LEIA-ME.txt").write_bytes(crlf(readme).encode("utf-8-sig"))
     version = version_info(["Windows 11 x64: instalação pelo .exe e jogo traduzido no Underkeep 1.0.6 "
-                            "(playtest da beta.3)",
+                            "(playtest da beta.3; esta versão, para o Underkeep 1.0.7, ainda sem playtest)",
                             "Windows 11 x64: desinstalação (playtest da beta.2)"],
                            ["Windows 10"])
     (stage / "VERSAO.txt").write_bytes(crlf(
@@ -288,7 +288,7 @@ def assemble_deck() -> Path:
     readme = readme.replace("{VERSION}", VERSION).replace("{BUILD}", str(project.expected_build))
     (stage / "LEIA-ME.txt").write_bytes(lf(readme).encode("utf-8"))
     info = version_info(["Steam Deck / SteamOS: instalação e jogo traduzido pelo Proton no Underkeep 1.0.6 "
-                         "(playtest da beta.3)",
+                         "(playtest da beta.3; esta versão, para o Underkeep 1.0.7, ainda sem playtest)",
                          "Steam Deck / SteamOS, modo Desktop: janela kdialog, instalação, jogo traduzido pelo "
                          "Proton e desinstalação (playtest da beta.2)",
                          "Steam Deck pelo terminal com o Python do SteamOS (playtest da beta.1)"],

@@ -83,6 +83,15 @@ class Entry:
         """ID ausente no slot que deve ser acrescentado: exige exceção ``MISSING_IN_SLOT`` justificada."""
         return any(x.get("code") == "MISSING_IN_SLOT" for x in self.exceptions)
 
+    def is_reference_gap(self) -> bool:
+        """ID usado pelo jogo e presente no slot, mas ausente na referência (defeito do original).
+
+        Exige exceção ``MISSING_IN_REFERENCE`` justificada e ``source_sha256`` igual a
+        :data:`ukloc.shadow.ABSENT_SHA256`: se o ID voltar à referência numa build futura, o hash deixa
+        de bater e a entrada fica desatualizada (``STALE_SOURCE``) até ser revista (Fase 2F).
+        """
+        return any(x.get("code") == "MISSING_IN_REFERENCE" for x in self.exceptions)
+
     def exception_rules(self, entry_id: str) -> list[ExceptionRule]:
         return [ExceptionRule(entry_id, item["code"], item["justification"]) for item in self.exceptions]
 
@@ -246,9 +255,17 @@ def add_pending(catalog: Catalog, ids: Iterable[str], reference: Mapping[str, st
 
 
 def stale_entries(catalog: Catalog, reference: Mapping[str, str]) -> list[str]:
-    """IDs cujo texto de referência mudou (ou sumiu) desde a tradução."""
-    return sorted(i for i, e in catalog.entries.items()
-                  if i not in reference or text_sha256(reference[i]) != e.source_sha256)
+    """IDs cujo texto de referência mudou (ou sumiu) desde a tradução.
+
+    Uma entrada ``MISSING_IN_REFERENCE`` com o hash de ausência não é desatualizada enquanto o ID
+    continuar fora da referência.
+    """
+    def current(entry_id: str, entry: Entry) -> str | None:
+        if entry_id in reference:
+            return text_sha256(reference[entry_id])
+        return ABSENT_SHA256 if entry.is_reference_gap() else None
+
+    return sorted(i for i, e in catalog.entries.items() if current(i, e) != e.source_sha256)
 
 
 def mark_stale(catalog: Catalog, reference: Mapping[str, str]) -> list[str]:
@@ -315,6 +332,15 @@ def validate_l10n(catalog: Catalog, reference: Mapping[str, str], slot: Mapping[
     Erros: ID inexistente na referência ou no slot, referência alterada (``STALE_SOURCE``) em entrada
     traduzida e todas as regras estruturais/textuais de :func:`ukloc.validate.validate_catalog`.
     Aviso ``LENGTH_OVER_SLOT``: texto visível mais longo que o do slot substituído além da tolerância.
+
+    Exceções de estrutura (com justificativa na entrada):
+
+    * ``MISSING_IN_SLOT`` (Fase 2A): ID da referência ausente no slot → aviso ``SLOT_ADDITION``;
+    * ``MISSING_IN_REFERENCE`` (Fase 2F): ID do slot, usado pelo jogo, ausente na referência por defeito
+      do original → aviso ``REFERENCE_GAP``; tokens e comprimento são comparados com o slot.
+
+    Uma exceção que deixou de se aplicar (o ID voltou à referência ou passou a existir no slot) gera
+    o aviso ``REFERENCE_GAP_OBSOLETE`` ou ``SLOT_ADDITION_OBSOLETE``.
     """
     report = CatalogReport()
     counts: dict[str, int] = {}
@@ -323,27 +349,47 @@ def validate_l10n(catalog: Catalog, reference: Mapping[str, str], slot: Mapping[
         key = f"{entry.translation_status}/{entry.review_status}"
         counts[key] = counts.get(key, 0) + 1
         if entry_id not in reference:
-            report.issues.append(Issue("UNKNOWN_ID", ERROR, entry_id, "não existe na referência"))
-            continue
-        if entry_id not in slot:
-            if entry.is_slot_addition():
-                report.issues.append(Issue("SLOT_ADDITION", WARNING, entry_id,
-                                           "ausente no slot de destino; será acrescentado (exceção justificada)"))
-            else:
-                report.issues.append(Issue("MISSING_IN_SLOT", ERROR, entry_id,
-                                           "não existe no slot de destino; não pode ser aplicado"))
-        if text_sha256(reference[entry_id]) != entry.source_sha256:
-            severity = ERROR if entry.translation_status == "translated" else WARNING
-            report.issues.append(Issue("STALE_SOURCE", severity, entry_id,
-                                       "texto de referência mudou desde a tradução"))
+            if not entry.is_reference_gap():
+                report.issues.append(Issue("UNKNOWN_ID", ERROR, entry_id, "não existe na referência"))
+                continue
+            if entry_id not in slot or entry.is_slot_addition():
+                report.issues.append(Issue("REFERENCE_GAP_INVALID", ERROR, entry_id,
+                                           "ausente na referência: só pode substituir um ID que já existe no slot"))
+                continue
+            report.issues.append(Issue("REFERENCE_GAP", WARNING, entry_id,
+                                       "ausente na referência; validado contra o slot (exceção justificada)"))
+            if entry.source_sha256 != ABSENT_SHA256:
+                severity = ERROR if entry.translation_status == "translated" else WARNING
+                report.issues.append(Issue("STALE_SOURCE", severity, entry_id,
+                                           "entrada sem referência exige o hash de ausência"))
+            ref_text = slot[entry_id]
+        else:
+            ref_text = reference[entry_id]
+            if entry.is_reference_gap():
+                report.issues.append(Issue("REFERENCE_GAP_OBSOLETE", WARNING, entry_id,
+                                           "exceção MISSING_IN_REFERENCE, mas o ID voltou à referência"))
+            if entry_id not in slot:
+                if entry.is_slot_addition():
+                    report.issues.append(Issue("SLOT_ADDITION", WARNING, entry_id,
+                                               "ausente no slot de destino; será acrescentado (exceção justificada)"))
+                else:
+                    report.issues.append(Issue("MISSING_IN_SLOT", ERROR, entry_id,
+                                               "não existe no slot de destino; não pode ser aplicado"))
+            elif entry.is_slot_addition():
+                report.issues.append(Issue("SLOT_ADDITION_OBSOLETE", WARNING, entry_id,
+                                           "exceção MISSING_IN_SLOT, mas o ID já existe no slot (será substituído)"))
+            if text_sha256(ref_text) != entry.source_sha256:
+                severity = ERROR if entry.translation_status == "translated" else WARNING
+                report.issues.append(Issue("STALE_SOURCE", severity, entry_id,
+                                           "texto de referência mudou desde a tradução"))
         if entry.text is None:
             continue
-        result = validate_catalog([(entry_id, entry.text)], {entry_id: reference[entry_id]}, glyphs=glyphs,
+        result = validate_catalog([(entry_id, entry.text)], {entry_id: ref_text}, glyphs=glyphs,
                                   exceptions=entry.exception_rules(entry_id))
         report.issues.extend(result.issues)
         length_waived = any(x["code"] == "LENGTH_OVER_SLOT" for x in entry.exceptions)
         if not length_waived:
-            limit = max(visible_length(slot.get(entry_id, "")), visible_length(reference[entry_id]))
+            limit = max(visible_length(slot.get(entry_id, "")), visible_length(ref_text))
             if visible_length(entry.text) > limit * length_tolerance + 2:
                 report.issues.append(Issue("LENGTH_OVER_SLOT", WARNING, entry_id,
                                            f"{visible_length(entry.text)} visíveis > {limit} (slot/ref)"))
@@ -375,12 +421,18 @@ def select_changes(project: Project, catalogs: Mapping[str, Catalog],
                 skipped.setdefault(f"{entry.translation_status}/{entry.review_status}", []).append(
                     f"{category}/{entry_id}")
                 continue
-            if entry_id not in ref or text_sha256(ref[entry_id]) != entry.source_sha256:
+            if entry_id in ref:
+                current = text_sha256(ref[entry_id])
+            elif entry.is_reference_gap():
+                current = ABSENT_SHA256
+            else:
+                current = None
+            if current != entry.source_sha256:
                 raise ShadowError(f"{category}/{entry_id}: referência {project.reference_language} mudou "
                                   "(jogo atualizado?) — revise antes de gerar")
             if entry_id in dst:
                 changes.append(Change(category, entry_id, text_sha256(dst[entry_id]), entry.text or ""))
-            elif entry.is_slot_addition():
+            elif entry.is_slot_addition() and entry_id in ref:
                 changes.append(Change(category, entry_id, ABSENT_SHA256, entry.text or "", add=True))
             else:
                 raise ShadowError(f"{category}/{entry_id}: ausente no slot {project.target_slot}")

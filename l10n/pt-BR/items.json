@@ -5197,14 +5197,8 @@
    "translation_status": "translated"
   },
   "item_respec_potion": {
-   "exceptions": [
-    {
-     "code": "MISSING_IN_SLOT",
-     "justification": "Entrada nova do patch 1.0.6 presente no en e ausente no slot es; acrescentada ao fim da tabela es (o jogo resolve por chave; sem ela, cai no inglês)."
-    }
-   ],
    "origin": "ia:fase-2a",
-   "review_note": "Fase 2A (patch 1.0.6): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_note": "Fase 2A (patch 1.0.6): entrada nova traduzida por IA. Revisão humana pendente. | Fase 2F (1.0.7): o slot es passou a ter este ID; exceção MISSING_IN_SLOT removida (agora é substituição comum).",
    "review_status": "pending",
    "source_sha256": "0f479f9f4bcd0d69aaf10bc18b9d5c37f83bc059af11b224a4e8c80536d8fd69",
    "terminology": [
@@ -5214,14 +5208,8 @@
    "translation_status": "translated"
   },
   "item_respec_potion_desc": {
-   "exceptions": [
-    {
-     "code": "MISSING_IN_SLOT",
-     "justification": "Entrada nova do patch 1.0.6 presente no en e ausente no slot es; acrescentada ao fim da tabela es (o jogo resolve por chave; sem ela, cai no inglês)."
-    }
-   ],
    "origin": "ia:fase-2a",
-   "review_note": "Fase 2A (patch 1.0.6): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_note": "Fase 2A (patch 1.0.6): entrada nova traduzida por IA. Revisão humana pendente. | Fase 2F (1.0.7): o slot es passou a ter este ID; exceção MISSING_IN_SLOT removida (agora é substituição comum).",
    "review_status": "pending",
    "source_sha256": "2251c8846dcf249fc2d96c21079c9ceaaaed9ec42dcb63583c22f9a6758702bb",
    "text": "Esqueça tudo o que aprendeu. Não se preocupe: você vai poder cometer os mesmos erros outra vez.",
@@ -5230,16 +5218,12 @@
   "item_respec_potion_feat": {
    "exceptions": [
     {
-     "code": "MISSING_IN_SLOT",
-     "justification": "Entrada nova do patch 1.0.6 presente no en e ausente no slot es; acrescentada ao fim da tabela es (o jogo resolve por chave; sem ela, cai no inglês)."
-    },
-    {
      "code": "LENGTH_OVER_SLOT",
      "justification": "Sem texto no slot es; limite vem só do en (31). Linhas _feat equivalentes já têm ~48 visíveis (ex.: item_blood_hatchet_feat). Conferir no playtest."
     }
    ],
    "origin": "ia:fase-2a",
-   "review_note": "Fase 2A (patch 1.0.6): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_note": "Fase 2A (patch 1.0.6): entrada nova traduzida por IA. Revisão humana pendente. | Fase 2F (1.0.7): o slot es passou a ter este ID; exceção MISSING_IN_SLOT removida (agora é substituição comum).",
    "review_status": "pending",
    "source_sha256": "56ba05b469f6a2b9f80cd760492d727470ee9b51492488f5bc634fb3661825d3",
    "terminology": [
