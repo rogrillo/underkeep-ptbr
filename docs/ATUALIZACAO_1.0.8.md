@@ -2,6 +2,10 @@
 
 Nota para quem usa a **Underkeep PT-BR v0.1.0-beta.4**.
 
+> **A Beta 5, compatível com o Underkeep 1.0.8, já está disponível:**
+> [Underkeep PT-BR v0.1.0-beta.5](https://github.com/rogrillo/underkeep-ptbr/releases/tag/v0.1.0-beta.5).
+> Ela ainda não teve playtest no jogo; veja a seção [Beta 5](#beta-5-para-o-underkeep-108).
+
 ## O que aconteceu
 
 O Underkeep recebeu a atualização **1.0.8**, build Steam **27473172**, com um **evento de Natal**. A Beta 4 da
@@ -48,11 +52,12 @@ Isso é esperado: use a Beta 5.
 
 ## Beta 5 para o Underkeep 1.0.8
 
-A **v0.1.0-beta.5** foi preparada para a build 27473172:
+A **[v0.1.0-beta.5](https://github.com/rogrillo/underkeep-ptbr/releases/tag/v0.1.0-beta.5)** foi publicada em
+21/12/2026, como *pre-release*, para a build 27473172:
 - 5.857 de 5.857 textos traduzíveis identificados, inclusive os 56 do evento de Natal;
 - o instalador reconhece só a build 27473172 e recusa as outras, inclusive a 1.0.7.
 
-Os testes automatizados e de instalação foram aprovados. **O playtest no jogo ainda não foi feito**: relatos de
+Os testes automatizados, de instalação e o CI foram aprovados. **O playtest no jogo ainda não foi feito**: relatos de
 problemas são bem-vindos. O que foi e o que não foi validado está em [VALIDACAO_BETA5.md](VALIDACAO_BETA5.md).
 
 1. Feche o jogo.
