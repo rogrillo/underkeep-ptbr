@@ -1,4 +1,70 @@
+# Underkeep PT-BR v0.1.0-beta.5
+
+> **Versão candidata**, ainda não publicada. O texto da página da release está em
+> [release/GITHUB_RELEASE_v0.1.0-beta.5.md](release/GITHUB_RELEASE_v0.1.0-beta.5.md).
+> Compatível com o **Underkeep 1.0.8** (Steam build `27473172`). Os testes automatizados e de instalação foram
+> aprovados; **o playtest no jogo ainda não foi feito**. Validação em [docs/VALIDACAO_BETA5.md](docs/VALIDACAO_BETA5.md).
+
+## Novidades
+
+- **Compatibilidade com o Underkeep 1.0.8**, build `27473172`. O instalador reconhece a build nova e continua recusando
+  versões incompatíveis, inclusive a 1.0.7, sem alterar nada.
+- **5.857 de 5.857** entradas traduzíveis identificadas e traduzidas:
+  - diálogos e narrativa: 3.549;
+  - interface: 1.110;
+  - itens: 881;
+  - habilidades: 317.
+- **Evento de Natal da 1.0.8** traduzido:
+  - 19 itens novos, com nome e descrição. As referências a filmes, livros e jogos usam os nomes conhecidos no Brasil,
+    como o Um Anel e a Varinha das Varinhas;
+  - a habilidade Expecto Snowtronum;
+  - a cena com Grgla e a carpa de Natal, e o inimigo Surpresa desagradável.
+- **Comandos novos** de troca de posição do herói (esquerda/direita e frente/trás).
+- **Atualização a partir da Beta 4:** o instalador encontra a versão anterior e oferece removê-la antes de instalar a
+  nova. Saves, configurações e outros mods são preservados.
+
+## Resultados dos testes
+
+| Plataforma ou verificação | Resultado |
+|---|---|
+| Windows | **playtest pendente** |
+| Steam Deck | **playtest pendente** |
+| Testes de fumaça dos dois pacotes | aprovados localmente (Windows 18/18, Steam Deck 14/14) |
+| Atualização a partir da Beta 4 | aprovada numa simulação com os executáveis reais e uma pasta Documentos de teste |
+| Testes automatizados | aprovados localmente |
+
+## Compatibilidade
+
+| | |
+|---|---|
+| Jogo | Underkeep **1.0.8**, Steam build **27473172**. Outras versões são recusadas |
+| Windows 11 (64 bits) | testes automáticos e de instalação; playtest pendente |
+| Steam Deck (SteamOS, Proton) | testes automáticos e de instalação; playtest pendente |
+| Windows 10, outras distribuições Linux | não testados |
+
+## Atualizar a partir da Beta 4
+
+1. Feche o jogo.
+2. Execute o instalador da Beta 5 e aceite remover a Beta 4 quando ele perguntar. Se preferir, desinstale a Beta 4
+   antes, com o desinstalador dela.
+3. Escolha **Español** nas opções de idioma.
+
+Detalhes em [docs/ATUALIZACAO_1.0.8.md](docs/ATUALIZACAO_1.0.8.md).
+
+## Limitações conhecidas
+
+- **Revisão humana em andamento**, inclusive das 56 entradas novas da 1.0.8 e das 256 novas ou alteradas da 1.0.7.
+- A tradução ocupa o lugar do **espanhol**.
+- Projeto comunitário, gratuito e não oficial, feito com assistência de IA e supervisão humana, sem afiliação com a
+  Rake in Grass.
+
+---
+
 # Underkeep PT-BR v0.1.0-beta.4
+
+> [!IMPORTANT]
+> **Compatibilidade:** a Beta 4 funciona só com a build 27294428 (Underkeep 1.0.7). Ela não é compatível com a
+> atualização 1.0.8 (build 27473172). Veja [docs/ATUALIZACAO_1.0.8.md](docs/ATUALIZACAO_1.0.8.md).
 
 > **Publicada em 12/12/2026** como *pre-release*:
 > [página da release v0.1.0-beta.4](https://github.com/rogrillo/underkeep-ptbr/releases/tag/v0.1.0-beta.4), cujo texto

@@ -2,7 +2,37 @@
 
 Histórico de mudanças por versão do Underkeep PT-BR. Notas para jogadores: [RELEASE_NOTES.md](RELEASE_NOTES.md).
 
-## [Não lançado]
+## [Não lançado] — 0.1.0-beta.5
+
+Compatível com o **Underkeep 1.0.8** (Steam build 27473172), a atualização do evento de Natal. **Ainda sem playtest
+no Underkeep 1.0.8.**
+
+### Adaptação ao Underkeep 1.0.8
+
+A Beta 4 continua disponível, mas só funciona no Underkeep 1.0.7 (build 27294428).
+
+- **Build 27473172:** `project.json` com o SHA-256 do executável e das tabelas de texto `en`/`es` da 1.0.8, conferidos
+  contra o inventário e o disco. Os formatos não mudaram: 107/107 `.rfile` e 22/22 `.db` com round-trip byte a byte.
+- **Catálogo** atualizado para 5.857 de 5.857 textos traduzíveis (interface 1.110, diálogos e narrativa 3.549, itens
+  881, habilidades 317):
+  - 56 entradas novas do evento de Natal: 19 itens (38 textos), a habilidade Expecto Snowtronum (4), a cena de Grgla
+    com a carpa (11), o inimigo Surpresa desagradável e os comandos de troca de posição do herói (2);
+  - `enter_red_mausoleum_intro_01`: o inglês corrigiu a frase repetida da 1.0.7; tradução mantida, hash atualizado;
+  - nenhuma mudança de tokens, nenhum acréscimo ao slot `es` e nenhum aviso de comprimento novo;
+  - as entradas novas aguardam revisão humana (origem `ia:fase-2g`).
+- **Instalador** `0.1.0-beta.5`: recusa builds diferentes de 27473172, inclusive a 1.0.7; com a Beta 4 instalada,
+  oferece removê-la antes de instalar. `VERSAO.txt` diz que esta versão ainda não teve playtest.
+- **Testes novos** (`tests/test_update_108.py`): entradas da 1.0.8 pendentes de revisão, exceções `UNTRANSLATED` só
+  nos nomes-paródia e tokens de formatação dos textos com placeholders. O teste contra a instalação real passou a
+  mirar a build 27473172.
+- **Validação** ([docs/VALIDACAO_BETA5.md](docs/VALIDACAO_BETA5.md)): suíte 239 aprovados e 3 pulados; testes de
+  fumaça Windows 18/18 e Steam Deck 14/14; migração simulada com os executáveis reais da Beta 4 e da Beta 5. Playtest
+  pendente.
+- **Documentação:** nota para jogadores da Beta 4 ([docs/ATUALIZACAO_1.0.8.md](docs/ATUALIZACAO_1.0.8.md)), notas de
+  versão, glossário (adições da Fase 2G), modelos de issue, `LEIA-ME.txt` dos pacotes e rascunho da GitHub Release
+  (`release/GITHUB_RELEASE_v0.1.0-beta.5.md`).
+
+### Documentação publicada após a Beta 4
 
 - Documentação atualizada para a Beta 4 publicada: README (status, compatibilidade, plataformas e download), notas de
   versão, nota de atualização da 1.0.7, guia de instalação, guia do Steam Deck e validação da Beta 4 (publicação, CI

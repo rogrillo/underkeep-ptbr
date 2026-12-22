@@ -378,3 +378,24 @@ Lady Puffella, Sir Moldsworth, Arachneira, Maxi Nunik.
 | Endurance (título do tooltip) | Constituição | O `en` voltou a ter o título; a tradução também (pendência da Fase 2A resolvida) |
 | Brenna (rótulo do mapa) | Brenna | Nome próprio, como os demais rótulos do mapa |
 | mushroom men / the colony / soul warden / the void (texto corrido) | homens-cogumelo / a colônia / guardião das almas / o vazio | A revisão do `en` da 1.0.7 passou esses termos para minúscula no texto corrido; o PT acompanha. Maiúscula só em títulos e nomes de item, missão ou classe (ex.: Invocador do Vazio) |
+
+## Adições da Fase 2G — patch 1.0.8, evento de Natal (provisórios)
+
+Os itens de Natal são paródias de filmes, livros e jogos. Quando a referência tem nome consagrado no Brasil, usa-se
+esse nome; os bordões que o jogo mantém iguais em todas as línguas ficam no original (exceção `UNTRANSLATED`).
+
+| Original (EN) | PT-BR | Observação |
+|---|---|---|
+| Swap Hero (Left/Right) / (Front/Back) | Trocar herói (esq./dir.) / (frente/trás) | Lista de comandos; o original não é traduzido em nenhuma língua e traz "Letf" |
+| Christmas (adjetivo em nome de item) | natalina / de Natal | "Carpa natalina da vingança", "Gemada natalina do Durok", "O Um Anel de Natal" |
+| Eggnog | gemada | — |
+| Stoneborn | Nascido da Pedra | Como em `tutorial_stoneborn_cannot_equip_armor` |
+| Frostmourne | Gélido Lamento | Nome da localização brasileira de World of Warcraft (o `es` e o `fr` também usam o nome local) |
+| The One Ring | o Um Anel | Edições brasileiras de O Senhor dos Anéis |
+| Elder Wand / elderwood | Varinha das Varinhas / sabugueiro | Edições brasileiras de Harry Potter |
+| Santa's Little Helper | Ajudante de Papai Noel | Nome do cachorro dos Simpsons no Brasil |
+| Rudolph | Rodolfo | A rena do nariz vermelho |
+| Sack of Holding | Saco sem fundo | Paródia da Bolsa Devoradora; "sem fundo" sustenta a piada da descrição |
+| Yippee-Ki-Yay / Expecto Snowtronum | mantidos | Iguais em todas as línguas do jogo |
+| Unpleasant Surprise (inimigo) | Surpresa desagradável | Caixa de frase, como os demais inimigos |
+| fishy (fala de Grgla) | peixinho | Grgla continua em 3ª pessoa e frases curtas; "precious" → "precioso" (Gollum) |

@@ -153,6 +153,48 @@
    "text": "Restaura {skill_heal_amount} pontos de vida de um herói.",
    "translation_status": "translated"
   },
+  "item_skill_xmas_snowball": {
+   "context": "Evento de Natal (1.0.8): paródia de feitiço (Expecto Patronum). Mantido como em todas as línguas do jogo.",
+   "exceptions": [
+    {
+     "code": "UNTRANSLATED",
+     "justification": "Nome-paródia de feitiço em latim macarrônico, mantido em todas as línguas do jogo."
+    }
+   ],
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "591740e5bc3db53809eb7bfb380c3b258d0407a6d3bedab2bd174cc399e21a14",
+   "text": "Expecto Snowtronum",
+   "translation_status": "translated"
+  },
+  "item_skill_xmas_snowball_stat_1": {
+   "context": "Mesmo padrão de item_skill_ice_shard_stat_1.",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "b743f54b99bdff26f0c48f84dd4f64f756abf6b819437b76cb8828a6d48353a1",
+   "text": "{color_ice}Dano de gelo{a:right}{skill_damage}",
+   "translation_status": "translated"
+  },
+  "item_skill_xmas_snowball_stat_2": {
+   "context": "Mesmo padrão de item_skill_ice_shard_stat_2.",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "9f89d50cf0b0dfce609df1f221fc13093ff34beb2245cea62e0f9ca410eacc4e",
+   "text": "Chance de congelar{a:right}{skill_status_chance}",
+   "translation_status": "translated"
+  },
+  "item_skill_xmas_snowball_summary": {
+   "context": "Evento de Natal (1.0.8).",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "e9a0dcbfcb73bd1d1a8c240c51a64a479349070d95413ea98a0daf9e904ce3a9",
+   "text": "Seu inimigo não vai a lugar nenhum na próxima rodada.",
+   "translation_status": "translated"
+  },
   "skill_arcane_flight": {
    "origin": "ia:lote-04",
    "review_note": "qa-auto:lote-04 (l10n-validate; amostragem IA). Revisão humana pendente.",

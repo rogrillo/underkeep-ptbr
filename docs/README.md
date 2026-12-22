@@ -7,8 +7,10 @@
 | [../README.md](../README.md) | o que é o projeto, download, instalação rápida, desinstalação, como reportar erros |
 | [INSTALACAO.md](INSTALACAO.md) | Windows: passo a passo, opções avançadas e solução de problemas |
 | [STEAM_DECK.md](STEAM_DECK.md) | Steam Deck: passo a passo, modo terminal, solução de problemas, roteiro de teste |
+| [ATUALIZACAO_1.0.8.md](ATUALIZACAO_1.0.8.md) | Underkeep 1.0.8 (evento de Natal): a Beta 4 não é compatível; use a Beta 5 |
 | [ATUALIZACAO_1.0.7.md](ATUALIZACAO_1.0.7.md) | Underkeep 1.0.7: a Beta 3 não é compatível; use a Beta 4 |
 | [ATUALIZACAO_1.0.6.md](ATUALIZACAO_1.0.6.md) | Underkeep 1.0.6: a Beta 2 não é compatível e deve ser desinstalada; use a Beta 3 |
+| [VALIDACAO_BETA5.md](VALIDACAO_BETA5.md) | Beta 5 (candidata, sem playtest): testes automáticos, migração da Beta 4 e o que falta |
 | [VALIDACAO_BETA4.md](VALIDACAO_BETA4.md) | Beta 4 (publicada, sem playtest): testes automáticos, CI, migração da Beta 3, publicação e o que falta, inclusive o playtest |
 | [VALIDACAO_BETA3.md](VALIDACAO_BETA3.md) | Beta 3 (publicada): playtests, testes, pendências editoriais e o que não foi comprovado |
 | [VALIDACAO_BETA2.md](VALIDACAO_BETA2.md) | o que foi testado em cada plataforma e com que evidência |

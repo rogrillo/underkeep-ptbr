@@ -887,6 +887,30 @@
    "text": "Painel do personagem",
    "translation_status": "translated"
   },
+  "control_swap_hero_horizontal": {
+   "context": "Lista de comandos (1.0.8): troca a posição do herói na fileira. O original traz 'Letf' (erro de digitação) e não é traduzido em nenhuma língua.",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "da1b3273ed527c7c056c3f5a62f079ab821d8442263bf0432acf6661166cd323",
+   "terminology": [
+    "Swap Hero -> Trocar herói"
+   ],
+   "text": "Trocar herói (esq./dir.)",
+   "translation_status": "translated"
+  },
+  "control_swap_hero_vertical": {
+   "context": "Lista de comandos (1.0.8): troca o herói entre a linha de frente e a retaguarda.",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "1578a1eee873669f1edb7881c46156d872bff7c260ba41d5073807ef9c6aa874",
+   "terminology": [
+    "Swap Hero -> Trocar herói"
+   ],
+   "text": "Trocar herói (frente/trás)",
+   "translation_status": "translated"
+  },
   "control_swap_weapons": {
    "context": "Lista de comandos (1.0.7).",
    "origin": "ia:fase-2f",
