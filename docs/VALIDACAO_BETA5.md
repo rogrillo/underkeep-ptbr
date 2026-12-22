@@ -1,6 +1,8 @@
-# Validação da v0.1.0-beta.5 (candidata)
+# Validação da v0.1.0-beta.5
 
-Registro consolidado em 21/12/2026, antes da publicação. Pacotes candidatos:
+Registro consolidado em 21/12/2026. A versão foi **publicada em 21/12/2026** como *pre-release*
+([página da release](https://github.com/rogrillo/underkeep-ptbr/releases/tag/v0.1.0-beta.5)), com os mesmos pacotes
+validados aqui, **sem playtest no jogo** (seção 5):
 - `Underkeep-PTBR-v0.1.0-beta.5-Windows.zip`, SHA-256 `36d84677…36b5`;
 - `Underkeep-PTBR-v0.1.0-beta.5-SteamDeck.zip`, SHA-256 `67a303fc…a5f6`.
 
@@ -11,7 +13,7 @@ Os tipos de evidência:
 - **Automático local:** testes `pytest`, testes de fumaça e simulações com os executáveis empacotados, na máquina de
   desenvolvimento (Windows 11, Python 3.13). O jogo instalado foi só lido, e todas as pastas Documentos usadas eram
   sintéticas.
-- **CI:** GitHub Actions, no Pull Request da versão.
+- **CI:** GitHub Actions do Pull Request #6 (seção 3).
 
 A versão visa **somente a build Steam 27473172** (Underkeep 1.0.8). O instalador recusa outras builds, inclusive a
 27294428 (1.0.7).
@@ -46,7 +48,7 @@ A versão visa **somente a build Steam 27473172** (Underkeep 1.0.8). O instalado
 | `Underkeep-PTBR-v0.1.0-beta.5-SteamDeck.zip` | **14/14** verificações (`scripts/smoke_test_steamdeck.py`); pack instalado **idêntico hash a hash** ao de uma instalação limpa pelo instalador Windows |
 | Conteúdo dos pacotes | auditoria automática do `build_release.py` aprovada: nenhum arquivo do jogo, versão `0.1.0-beta.5` em `VERSAO.txt` e `LEIA-ME.txt` |
 | Suíte `pytest` local | **239 aprovados, 3 pulados, 0 falhas**, incluindo a validação do catálogo contra a instalação 1.0.8 real (só leitura). Os pulados exigem links simbólicos ou `unzip` do Linux |
-| CI (GitHub Actions) | roda no Pull Request da versão (`tests (3.11)`, `tests (3.13)` e `linux`) |
+| CI (GitHub Actions), [execução 50933329326](https://github.com/rogrillo/underkeep-ptbr/actions/runs/50933329326), commit `7c820f9` (PR #6) | **aprovado** nos três jobs: `tests (3.11)` e `tests (3.13)` no Windows, 239 aprovados e 3 pulados cada; `linux`, 240 aprovados e 2 pulados. O push da branch (execução 50933284801) também passou |
 
 ### Atualização com a Beta 4 instalada
 
@@ -84,3 +86,21 @@ reais da Beta 4 publicada e da Beta 5 candidata, numa pasta Documentos sintétic
 - **Revisão humana** das 56 entradas novas, todas `translated`/`pending`, origem `ia:fase-2g`. Continuam pendentes as
   256 entradas novas ou alteradas da Beta 4 (origem `ia:fase-2f`).
 - Todos os caminhos narrativos e finais; Windows 10 e distribuições Linux além do SteamOS.
+
+## 6. Publicação
+
+| Verificação | Resultado |
+|---|---|
+| Merge | PR #6 no commit `3fedf14bd125612e8e15a40656ac6c3c09e77c0e` da `main`, com a mesma árvore de `7c820f9` (o commit aprovado no CI) |
+| Tag | `v0.1.0-beta.5` → `3fedf14` |
+| Release | publicada em 21/12/2026 (21:18, horário de Brasília) como *pre-release*, não rascunho; página acessível sem login |
+| Assets | 4: os dois ZIPs e os dois `.sha256`. Baixados da página pública: `sha256sum -c` OK e idênticos byte a byte aos pacotes validados acima |
+| Arquivos do jogo nos pacotes | nenhum: só `.exe` do instalador, `.json`, `.py`, `.sh` e `.txt`; nenhum arquivo com hash igual ao de um arquivo da instalação 1.0.8 |
+
+| Arquivo | SHA-256 |
+|---|---|
+| `Underkeep-PTBR-v0.1.0-beta.5-Windows.zip` | `36d84677fbe99880b561c77e851de0a578791085f5b16e9ab06f9856f23836b5` |
+| `Underkeep-PTBR-v0.1.0-beta.5-SteamDeck.zip` | `67a303fcbe5bc3d3d14e32dad43abdd74ec533a4c4c17698a6a8908d04a7f5a6` |
+
+A Beta 5 foi publicada **sem playtest e sem a revisão humana** das entradas novas, a pedido do mantenedor. As
+pendências da seção 5 continuam valendo.

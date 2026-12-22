@@ -12,16 +12,16 @@ habilidades e interface.
 > **comprado na Steam**. Nenhum arquivo do jogo é distribuído aqui. Veja o [aviso legal](AVISO_LEGAL.md).
 
 > [!IMPORTANT]
-> **Underkeep 1.0.7:** use a **[Beta 4](https://github.com/rogrillo/underkeep-ptbr/releases/tag/v0.1.0-beta.4)**,
-> feita para a build 27294428. A Beta 3 só funciona na build 26770834 (Underkeep 1.0.6). Se você usa a Beta 3:
+> **Underkeep 1.0.8 (evento de Natal):** use a **[Beta 5](https://github.com/rogrillo/underkeep-ptbr/releases/tag/v0.1.0-beta.5)**,
+> feita para a build 27473172. A Beta 4 só funciona na build 27294428 (Underkeep 1.0.7). Se você usa a Beta 4:
 > 1. feche o jogo;
-> 2. execute o instalador da Beta 4: ele encontra a Beta 3 e oferece removê-la antes de instalar. Se preferir,
->    desinstale a Beta 3 antes, com o desinstalador dela, que continua funcionando depois da atualização.
+> 2. execute o instalador da Beta 5: ele encontra a Beta 4 e oferece removê-la antes de instalar. Se preferir,
+>    desinstale a Beta 4 antes, com o desinstalador dela, que continua funcionando depois da atualização.
 >
-> A Beta 4 passou nos testes automatizados e de instalação, mas **ainda não teve playtest** no Underkeep 1.0.7.
-> Os instaladores continuam recusando builds incompatíveis. Detalhes em
-> [docs/ATUALIZACAO_1.0.7.md](docs/ATUALIZACAO_1.0.7.md). Histórico da 1.0.6:
-> [docs/ATUALIZACAO_1.0.6.md](docs/ATUALIZACAO_1.0.6.md).
+> A Beta 5 passou nos testes automatizados, de instalação e no CI, mas **ainda não teve playtest** no Underkeep
+> 1.0.8, e os textos novos do evento de Natal ainda não tiveram revisão humana. Os instaladores continuam recusando
+> builds incompatíveis. Detalhes em [docs/ATUALIZACAO_1.0.8.md](docs/ATUALIZACAO_1.0.8.md). Histórico:
+> [1.0.7](docs/ATUALIZACAO_1.0.7.md) e [1.0.6](docs/ATUALIZACAO_1.0.6.md).
 
 **Ir direto para:** [Screenshots](#screenshots) · [Download](#download) · [Instalar no Windows](#instalação-no-windows) ·
 [Instalar no Steam Deck](#instalação-no-steam-deck) · [Ativar o português](#como-jogar-em-português) ·
@@ -60,19 +60,19 @@ Rake in Grass e não são cobertas pelas licenças deste projeto.</sub>
 
 | | |
 |---|---|
-| Versão da tradução | **0.1.0-beta.4**, publicada em 12/12/2026 como *pre-release* ([baixar](https://github.com/rogrillo/underkeep-ptbr/releases/tag/v0.1.0-beta.4)) |
-| Versão do jogo | **Underkeep 1.0.7**, Steam build **27294428**. Outras builds são recusadas pelo instalador |
-| Cobertura | **5.801 de 5.801** entradas traduzíveis identificadas (100%) |
-| Revisão editorial | **em andamento**: a tradução está completa, mas a revisão humana (inclusive das 256 entradas novas ou alteradas para a 1.0.7) e o playtest de todos os caminhos ainda não terminaram |
-| Plataformas | Windows e Steam Deck: testes automatizados e de instalação aprovados; **playtest da beta.4 no Underkeep 1.0.7 ainda pendente** ([detalhes](#plataformas)) |
+| Versão da tradução | **0.1.0-beta.5**, publicada em 21/12/2026 como *pre-release* ([baixar](https://github.com/rogrillo/underkeep-ptbr/releases/tag/v0.1.0-beta.5)) |
+| Versão do jogo | **Underkeep 1.0.8**, Steam build **27473172**. Outras builds são recusadas pelo instalador |
+| Cobertura | **5.857 de 5.857** entradas traduzíveis identificadas (100%) |
+| Revisão editorial | **em andamento**: a tradução está completa, mas a revisão humana (inclusive das 56 entradas novas da 1.0.8 e das 256 novas ou alteradas da 1.0.7) e o playtest de todos os caminhos ainda não terminaram |
+| Plataformas | Windows e Steam Deck: testes automatizados e de instalação aprovados; **playtest da beta.5 no Underkeep 1.0.8 ainda pendente** ([detalhes](#plataformas)) |
 
 | Categoria | Entradas |
 |---|---:|
-| Diálogos e narrativa | 3.537 |
-| Interface | 1.108 |
-| Itens | 843 |
-| Habilidades | 313 |
-| **Total** | **5.801** |
+| Diálogos e narrativa | 3.549 |
+| Interface | 1.110 |
+| Itens | 881 |
+| Habilidades | 317 |
+| **Total** | **5.857** |
 
 "Cobertura completa" significa que todo texto do jogo tem tradução. Isso não quer dizer que todo texto já foi revisado
 e testado em jogo. Erros de tradução, quebras de layout e inconsistências ainda podem aparecer: sua ajuda para
@@ -82,29 +82,30 @@ encontrá-los é bem-vinda.
 
 | Plataforma | Situação |
 |---|---|
-| Windows 11 (64 bits) | **beta.4 (Underkeep 1.0.7):** pacote aprovado nos testes automáticos de instalação, atualização a partir da Beta 3 e desinstalação; **playtest pendente**. **Testado na beta.3:** instalação pelo `.exe` e tradução jogada no Underkeep 1.0.6. **Testado na beta.2:** desinstalação com retorno ao espanhol original |
-| Steam Deck / SteamOS (Proton) | **beta.4 (Underkeep 1.0.7):** pacote aprovado nos testes automáticos; **playtest pendente**. **Testado na beta.3:** instalação e tradução jogada no Underkeep 1.0.6. **Testado na beta.2:** janela de instalação no modo Desktop (`kdialog`), detecção automática do jogo e do prefixo Proton, bloqueio com o jogo aberto e desinstalação. Sem `sudo` e sem instalar Python |
+| Windows 11 (64 bits) | **beta.5 (Underkeep 1.0.8):** pacote aprovado nos testes automáticos de instalação, atualização a partir da Beta 4 e desinstalação; **playtest pendente**. **beta.4 (Underkeep 1.0.7):** idem, sem playtest. **Testado na beta.3:** instalação pelo `.exe` e tradução jogada no Underkeep 1.0.6. **Testado na beta.2:** desinstalação com retorno ao espanhol original |
+| Steam Deck / SteamOS (Proton) | **beta.5 (Underkeep 1.0.8):** pacote aprovado nos testes automáticos; **playtest pendente**. **beta.4 (Underkeep 1.0.7):** idem, sem playtest. **Testado na beta.3:** instalação e tradução jogada no Underkeep 1.0.6. **Testado na beta.2:** janela de instalação no modo Desktop (`kdialog`), detecção automática do jogo e do prefixo Proton, bloqueio com o jogo aberto e desinstalação. Sem `sudo` e sem instalar Python |
 | Windows 10 | Não testado (deve funcionar como no Windows 11) |
 | Outras distribuições Linux | Não testado |
 
-Resultados detalhados: [docs/VALIDACAO_BETA4.md](docs/VALIDACAO_BETA4.md). Histórico:
-[docs/VALIDACAO_BETA3.md](docs/VALIDACAO_BETA3.md) e [docs/VALIDACAO_BETA2.md](docs/VALIDACAO_BETA2.md).
+Resultados detalhados: [docs/VALIDACAO_BETA5.md](docs/VALIDACAO_BETA5.md). Histórico:
+[docs/VALIDACAO_BETA4.md](docs/VALIDACAO_BETA4.md), [docs/VALIDACAO_BETA3.md](docs/VALIDACAO_BETA3.md) e
+[docs/VALIDACAO_BETA2.md](docs/VALIDACAO_BETA2.md).
 
 ## Download
 
-Baixe na página da **[versão 0.1.0-beta.4](https://github.com/rogrillo/underkeep-ptbr/releases/tag/v0.1.0-beta.4)**,
-em **Assets**, o ZIP da sua plataforma. Todas as versões ficam em **[Releases](../../releases)**. A Beta 4 funciona só
-no Underkeep 1.0.7; para o 1.0.6, a Beta 3 continua disponível na
-[página dela](https://github.com/rogrillo/underkeep-ptbr/releases/tag/v0.1.0-beta.3).
+Baixe na página da **[versão 0.1.0-beta.5](https://github.com/rogrillo/underkeep-ptbr/releases/tag/v0.1.0-beta.5)**,
+em **Assets**, o ZIP da sua plataforma. Todas as versões ficam em **[Releases](../../releases)**. A Beta 5 funciona só
+no Underkeep 1.0.8; para o 1.0.7, a Beta 4 continua disponível na
+[página dela](https://github.com/rogrillo/underkeep-ptbr/releases/tag/v0.1.0-beta.4).
 
 | Pacote | Para quem | SHA-256 |
 |---|---|---|
-| `Underkeep-PTBR-v0.1.0-beta.4-Windows.zip` | Windows (não precisa de Python) | `03f603fa04604f6af535909b1cbf28b88c5603897c52e8dbcd44b93d47879ce3` |
-| `Underkeep-PTBR-v0.1.0-beta.4-SteamDeck.zip` | Steam Deck no modo Desktop (usa o Python que já vem no SteamOS) | `cccb1ef9632ca22fcdd3f4ee7561962a5019ba7ea304fe4f6e52fc9d3a1f44fe` |
+| `Underkeep-PTBR-v0.1.0-beta.5-Windows.zip` | Windows (não precisa de Python) | `36d84677fbe99880b561c77e851de0a578791085f5b16e9ab06f9856f23836b5` |
+| `Underkeep-PTBR-v0.1.0-beta.5-SteamDeck.zip` | Steam Deck no modo Desktop (usa o Python que já vem no SteamOS) | `67a303fcbe5bc3d3d14e32dad43abdd74ec533a4c4c17698a6a8908d04a7f5a6` |
 
 Cada pacote vem com um arquivo `.sha256` para você conferir o download: no Windows,
-`Get-FileHash .\Underkeep-PTBR-v0.1.0-beta.4-Windows.zip -Algorithm SHA256`; no Steam Deck,
-`sha256sum -c Underkeep-PTBR-v0.1.0-beta.4-SteamDeck.zip.sha256`. Nenhum deles contém arquivos do jogo: a
+`Get-FileHash .\Underkeep-PTBR-v0.1.0-beta.5-Windows.zip -Algorithm SHA256`; no Steam Deck,
+`sha256sum -c Underkeep-PTBR-v0.1.0-beta.5-SteamDeck.zip.sha256`. Nenhum deles contém arquivos do jogo: a
 tradução é gerada no seu computador, a partir da sua própria instalação. Baixe somente da página oficial do projeto.
 
 ## Instalação no Windows
@@ -153,8 +154,8 @@ O desinstalador remove só a pasta criada pelo instalador, depois de conferir qu
 original volta a funcionar.
 
 > **Quando a Steam atualizar o Underkeep, desinstale a tradução** e aguarde uma versão compatível. A tradução
-> instalada contém uma cópia dos dados da versão anterior do jogo. Isso vale para a Beta 3 com o Underkeep 1.0.7:
-> veja [docs/ATUALIZACAO_1.0.7.md](docs/ATUALIZACAO_1.0.7.md).
+> instalada contém uma cópia dos dados da versão anterior do jogo. Isso vale para a Beta 4 com o Underkeep 1.0.8:
+> veja [docs/ATUALIZACAO_1.0.8.md](docs/ATUALIZACAO_1.0.8.md).
 
 ## Limitações conhecidas
 

@@ -2,10 +2,18 @@
 
 Histórico de mudanças por versão do Underkeep PT-BR. Notas para jogadores: [RELEASE_NOTES.md](RELEASE_NOTES.md).
 
-## [Não lançado] — 0.1.0-beta.5
+## [Não lançado]
 
-Compatível com o **Underkeep 1.0.8** (Steam build 27473172), a atualização do evento de Natal. **Ainda sem playtest
-no Underkeep 1.0.8.**
+- Documentação atualizada para a Beta 5 publicada: README (aviso, status, plataformas e download), notas de
+  versão, nota de atualização da 1.0.8, guia de instalação, guia do Steam Deck e validação da Beta 5 (publicação, CI
+  e hashes conferidos na página da release).
+- Texto publicado da GitHub Release da Beta 5 registrado em `release/GITHUB_RELEASE_v0.1.0-beta.5.md`.
+
+## [0.1.0-beta.5] — 21/12/2026
+
+Compatível com o **Underkeep 1.0.8** (Steam build 27473172), a atualização do evento de Natal. Publicada como
+*pre-release*: [página da release](https://github.com/rogrillo/underkeep-ptbr/releases/tag/v0.1.0-beta.5). **Ainda sem playtest no Underkeep
+1.0.8**: foi publicada com os testes automatizados, de instalação e o CI aprovados.
 
 ### Adaptação ao Underkeep 1.0.8
 
@@ -26,8 +34,9 @@ A Beta 4 continua disponível, mas só funciona no Underkeep 1.0.7 (build 272944
   nos nomes-paródia e tokens de formatação dos textos com placeholders. O teste contra a instalação real passou a
   mirar a build 27473172.
 - **Validação** ([docs/VALIDACAO_BETA5.md](docs/VALIDACAO_BETA5.md)): suíte 239 aprovados e 3 pulados; testes de
-  fumaça Windows 18/18 e Steam Deck 14/14; migração simulada com os executáveis reais da Beta 4 e da Beta 5. Playtest
-  pendente.
+  fumaça Windows 18/18 e Steam Deck 14/14; migração simulada com os executáveis reais da Beta 4 e da Beta 5; CI do PR #6
+  aprovado no commit `7c820f9` (Windows 3.11 e 3.13: 239 aprovados e 3 pulados cada; Linux: 240 aprovados e 2
+  pulados). Playtest pendente.
 - **Documentação:** nota para jogadores da Beta 4 ([docs/ATUALIZACAO_1.0.8.md](docs/ATUALIZACAO_1.0.8.md)), notas de
   versão, glossário (adições da Fase 2G), modelos de issue, `LEIA-ME.txt` dos pacotes e rascunho da GitHub Release
   (`release/GITHUB_RELEASE_v0.1.0-beta.5.md`).

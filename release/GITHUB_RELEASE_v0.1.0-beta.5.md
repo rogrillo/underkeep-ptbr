@@ -1,8 +1,11 @@
 <!--
-Rascunho do texto da GitHub Release v0.1.0-beta.5 (pre-release). Publicar sem este comentário.
-Título: Underkeep PT-BR v0.1.0-beta.5 - Compatibilidade com Underkeep 1.0.8. Tag: v0.1.0-beta.5 (commit do merge na main).
+Texto da GitHub Release v0.1.0-beta.5, publicada em 21/12/2026 (21:18, horário de Brasília) como pre-release.
+Título: Underkeep PT-BR v0.1.0-beta.5 - Compatibilidade com Underkeep 1.0.8. Tag: v0.1.0-beta.5 (commit 3fedf14).
 Assets: Underkeep-PTBR-v0.1.0-beta.5-Windows.zip, Underkeep-PTBR-v0.1.0-beta.5-Windows.zip.sha256,
 Underkeep-PTBR-v0.1.0-beta.5-SteamDeck.zip e Underkeep-PTBR-v0.1.0-beta.5-SteamDeck.zip.sha256.
+Texto conferido com a página da release: idêntico ao publicado (fim de linha normalizado para LF).
+Publicada sem playtest no Underkeep 1.0.8 e sem revisão humana dos textos novos, como diz a seção "Compatibilidade".
+Este comentário não faz parte do texto publicado.
 -->
 
 # Underkeep PT-BR v0.1.0-beta.5

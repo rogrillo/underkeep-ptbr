@@ -1,8 +1,9 @@
 # Underkeep PT-BR v0.1.0-beta.5
 
-> **Versão candidata**, ainda não publicada. O texto da página da release está em
-> [release/GITHUB_RELEASE_v0.1.0-beta.5.md](release/GITHUB_RELEASE_v0.1.0-beta.5.md).
-> Compatível com o **Underkeep 1.0.8** (Steam build `27473172`). Os testes automatizados e de instalação foram
+> **Publicada em 21/12/2026** como *pre-release*:
+> [página da release v0.1.0-beta.5](https://github.com/rogrillo/underkeep-ptbr/releases/tag/v0.1.0-beta.5), cujo texto
+> está em [release/GITHUB_RELEASE_v0.1.0-beta.5.md](release/GITHUB_RELEASE_v0.1.0-beta.5.md).
+> Compatível com o **Underkeep 1.0.8** (Steam build `27473172`). Os testes automatizados, de instalação e o CI foram
 > aprovados; **o playtest no jogo ainda não foi feito**. Validação em [docs/VALIDACAO_BETA5.md](docs/VALIDACAO_BETA5.md).
 
 ## Novidades
@@ -31,7 +32,7 @@
 | Steam Deck | **playtest pendente** |
 | Testes de fumaça dos dois pacotes | aprovados localmente (Windows 18/18, Steam Deck 14/14) |
 | Atualização a partir da Beta 4 | aprovada numa simulação com os executáveis reais e uma pasta Documentos de teste |
-| Testes automatizados | aprovados localmente |
+| Testes automatizados | aprovados localmente e no CI (Windows e Linux) |
 
 ## Compatibilidade
 

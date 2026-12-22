@@ -2,6 +2,9 @@
 
 Nota para quem usa a **Underkeep PT-BR v0.1.0-beta.3**.
 
+> **Já saiu o Underkeep 1.0.8**, e a Beta 4 não é compatível com ele. Para a 1.0.8, use a Beta 5: veja
+> [ATUALIZACAO_1.0.8.md](ATUALIZACAO_1.0.8.md).
+
 > **A Beta 4, compatível com o Underkeep 1.0.7, já está disponível:**
 > [Underkeep PT-BR v0.1.0-beta.4](https://github.com/rogrillo/underkeep-ptbr/releases/tag/v0.1.0-beta.4).
 > Ela ainda não teve playtest no jogo; veja a seção [Beta 4](#beta-4-para-o-underkeep-107).
