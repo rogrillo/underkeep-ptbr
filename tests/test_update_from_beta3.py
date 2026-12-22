@@ -292,24 +292,24 @@ def test_beta4_refuses_the_106_build(fake_game: Path, docs: Path, tmp_path: Path
 
 
 # ------------------------------------------------------------------ catálogo versionado
-def test_versioned_catalog_targets_build_27294428() -> None:
+def test_versioned_catalog_targets_current_build() -> None:
     project = l10n.load_project(ROOT / "l10n" / "pt-BR" / "project.json")
-    assert project.expected_build == "27294428"
-    assert installer.VERSION == "0.1.0-beta.4"
+    assert project.expected_build == "27473172"  # Underkeep 1.0.8 (Fase 2G)
+    assert installer.VERSION == "0.1.0-beta.5"
     catalogs = l10n.load_catalogs(ROOT / "l10n" / "pt-BR")
     gaps = {(c, i) for c, cat in catalogs.items() for i, e in cat.entries.items() if e.is_reference_gap()}
     assert gaps == {("game", "lantern_finale_paladin_03")}
     assert all(catalogs[c].entries[i].source_sha256 == shadow.ABSENT_SHA256 for c, i in gaps)
-    # As 5 entradas que a Beta 3 acrescentava ao slot existem no es da 1.0.7: nenhuma exceção sobrou.
+    # As 5 entradas que a Beta 3 acrescentava ao slot existem no es desde a 1.0.7: nenhuma exceção sobrou.
     assert not [i for cat in catalogs.values() for i, e in cat.entries.items() if e.is_slot_addition()]
     for cat in catalogs.values():
         for entry in cat.entries.values():
-            assert entry.review_status != "approved" or entry.origin != "ia:fase-2f"
+            assert entry.review_status != "approved" or entry.origin not in ("ia:fase-2f", "ia:fase-2g")
 
 
-@pytest.mark.skipif(not REAL_GAME.is_dir() or steam.game_build(REAL_GAME) != "27294428",
+@pytest.mark.skipif(not REAL_GAME.is_dir() or steam.game_build(REAL_GAME) != "27473172",
                     reason="instalação real ausente ou em outra build (ex.: CI)")
-def test_versioned_catalog_validates_against_the_real_107_install() -> None:
+def test_versioned_catalog_validates_against_the_real_install() -> None:
     """Só leitura do jogo real: nenhum erro, e a única lacuna é a fala do paladino."""
     project = l10n.load_project(ROOT / "l10n" / "pt-BR" / "project.json")
     reference, slot = installer._game_tables(REAL_GAME, project)

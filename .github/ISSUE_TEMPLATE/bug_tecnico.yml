@@ -12,14 +12,14 @@ body:
     attributes:
       label: Versão do jogo
       description: Build da Steam (Propriedades > Atualizações) ou data da última atualização.
-      placeholder: "ex.: build 27294428"
+      placeholder: "ex.: build 27473172"
     validations:
       required: true
   - type: input
     id: versao_traducao
     attributes:
       label: Versão da tradução
-      placeholder: "ex.: 0.1.0-beta.4"
+      placeholder: "ex.: 0.1.0-beta.5"
     validations:
       required: true
   - type: input

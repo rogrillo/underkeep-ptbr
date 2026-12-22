@@ -1,4 +1,4 @@
-"""Formatos binários observados na engine de Underkeep (builds Steam 26592006, 26770834 e 27294428)."""
+"""Formatos binários observados na engine de Underkeep (builds Steam 26592006, 26770834, 27294428 e 27473172)."""
 
 
 class FormatError(ValueError):

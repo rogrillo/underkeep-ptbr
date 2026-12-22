@@ -6869,6 +6869,367 @@
    "source_sha256": "e2b3a9bad738ad65d0d610fef6212e36fd17c064b74e268a3d12211f4ec0061f",
    "text": "Só cuidado com os cupins!",
    "translation_status": "translated"
+  },
+  "item_xmas_butter_knife": {
+   "context": "Evento de Natal (1.0.8): Frostmourne, a espada de World of Warcraft, com o nome da localização brasileira do jogo (as versões es e fr também usam o nome oficial local).",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "12c6782ecd3b3562fa30a843315893332df67b38da037d3e92bfbfdc7338af62",
+   "text": "Faca de manteiga do Gélido Lamento",
+   "translation_status": "translated"
+  },
+  "item_xmas_butter_knife_desc": {
+   "context": "Evento de Natal (1.0.8).",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "5c35bc86f595e01e3a78c63ed2197518ef390edcd8cb1255db3ccd9ca9e6e0a8",
+   "text": "Tem fome de almas. E, às vezes, de manteiga.",
+   "translation_status": "translated"
+  },
+  "item_xmas_carp": {
+   "context": "Evento de Natal (1.0.8).",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "fc024430f7b2d522de83781c7b826c97ac1071ff153615794e5df46dc1085755",
+   "text": "Carpa natalina da vingança",
+   "translation_status": "translated"
+  },
+  "item_xmas_carp_desc": {
+   "context": "Alusão à carpa de Natal da Europa Central, guardada viva na banheira antes da ceia.",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "99b8ea9d7517cb634b86e05bf6ee1e4fc5ebdaee04bd425c30474d5f9c0ea8fe",
+   "text": "Todo inverno, incontáveis carpas encontram seu destino nas mãos de famílias famintas. Esta tem outros planos. Ela se lembra da banheira.",
+   "translation_status": "translated"
+  },
+  "item_xmas_crossbow": {
+   "context": "Evento de Natal (1.0.8): bordão de Duro de Matar, mantido como em todas as línguas do jogo.",
+   "exceptions": [
+    {
+     "code": "UNTRANSLATED",
+     "justification": "Bordão de filme mantido em todas as línguas do jogo."
+    }
+   ],
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "82e25e71d62155629ee790d5972a80337d4cedcc6d9055ecfecbec41f6821fbc",
+   "text": "Yippee-Ki-Yay",
+   "translation_status": "translated"
+  },
+  "item_xmas_crossbow_desc": {
+   "context": "Paródia de Duro de Matar ('Agora eu tenho uma metralhadora. Ho, ho, ho.').",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "0ca5968be9c8822e489163266cadc0ccf4c8a6628f2d91d852f3ea1157c0e437",
+   "text": "Agora eu tenho uma besta. Ho, ho, ho.",
+   "translation_status": "translated"
+  },
+  "item_xmas_eggnog": {
+   "context": "Evento de Natal (1.0.8). Eggnog -> gemada.",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "a2c7093db21a8869b5179fe6cb30a73fed57ab9239a8a98eb64af97299b83e90",
+   "text": "Gemada natalina do Durok",
+   "translation_status": "translated"
+  },
+  "item_xmas_eggnog_desc": {
+   "context": "Evento de Natal (1.0.8).",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "70e91e06f12ebabde537a4a7256cd0e88e5d4c967316b9f4a369f70c398fe8f9",
+   "text": "O tradicional café da manhã dos anões na manhã de Natal.",
+   "translation_status": "translated"
+  },
+  "item_xmas_eggnog_feat": {
+   "context": "Linhas de efeito: Vida restaurada / Vigor restaurado (glossário).",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "7429229e3614f059d587fc003fdb8c54b3e6508a700b15e134780b6638895337",
+   "terminology": [
+    "Health -> Vida",
+    "Stamina -> Vigor"
+   ],
+   "text": "{a:left}Vida restaurada{a:right}{heal_amount}\\n{a:left}Vigor restaurado{a:right}{stamina_amount}",
+   "translation_status": "translated"
+  },
+  "item_xmas_elder_wand": {
+   "context": "Evento de Natal (1.0.8): Harry Potter ('Varinha das Varinhas', como nas edições brasileiras).",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "6901740d84a56adb25c4df6cd0baee4a851fc6b6a7236be76076d411e763a210",
+   "text": "A Varinha das Varinhas de Natal",
+   "translation_status": "translated"
+  },
+  "item_xmas_elder_wand_desc": {
+   "context": "Evento de Natal (1.0.8). Elderwood -> sabugueiro.",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "d120a3a5062aa40488d5630e5d3fd9f9a2602cf8708e9833b68e1c23dc1cc1d8",
+   "text": "Muito antes da fundação de Underkeep, os magos das montanhas do norte se reuniam a cada inverno para prender o poder da geada em uma única varinha de sabugueiro. A tradição caiu no esquecimento há muito tempo.",
+   "translation_status": "translated"
+  },
+  "item_xmas_gingerbread": {
+   "context": "Evento de Natal (1.0.8): biscoito de gengibre em forma de guerreiro orc.",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "cc25a1f396c0171a2b5452735bd9f0580819459014065d2216f71962f6e94d21",
+   "text": "Guerreiro orc de gengibre",
+   "translation_status": "translated"
+  },
+  "item_xmas_gingerbread_desc": {
+   "context": "Evento de Natal (1.0.8).",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "b4a14c625f694fcec59229eddbf2ec94cbed6748c7ff58fd39b2f9a14a43565e",
+   "text": "A tradição manda arrancar primeiro a cabeça dele com uma mordida.",
+   "translation_status": "translated"
+  },
+  "item_xmas_gizmo": {
+   "context": "Evento de Natal (1.0.8): alusão a Gremlins.",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "5c4f803e6addeb878f1cb0a201bae09dd986e9f78a0e607eb99fa6edea720ba4",
+   "text": "Lanchinho de Natal do Gizmo",
+   "translation_status": "translated"
+  },
+  "item_xmas_gizmo_desc": {
+   "context": "Regra de Gremlins.",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "2a3f3705cf407e6475807bd8a134d86b95f04452f723838f7b9d4ed4378aa5a9",
+   "text": "Não comer depois da meia-noite.",
+   "translation_status": "translated"
+  },
+  "item_xmas_hot_chocolate": {
+   "context": "Evento de Natal (1.0.8).",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "89c3c4d6b07a950405a47fa8ea73f894f2b621e0bcbbcd0aa08c0923812b81d9",
+   "text": "Chocolate quente élfico",
+   "translation_status": "translated"
+  },
+  "item_xmas_hot_chocolate_desc": {
+   "context": "Evento de Natal (1.0.8).",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "1eeb18ed7d8402a6ac161a5100b80aa756c9ebfd9f88427e67ea55e0a3394cf0",
+   "text": "A receita é um segredo muito bem guardado. Provavelmente é só chocolate.",
+   "translation_status": "translated"
+  },
+  "item_xmas_invisibility_cloak": {
+   "context": "Evento de Natal (1.0.8).",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "7c121643e5bf2dd498004ce9327edfae912b1778acfaa6c8ef0ca20cdda090ae",
+   "text": "Capa da quase invisibilidade",
+   "translation_status": "translated"
+  },
+  "item_xmas_invisibility_cloak_desc": {
+   "context": "Evento de Natal (1.0.8).",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "a853bc2238594c6eadfb2c6879050af5c7d961e39e834fefc8a77012c9fca975",
+   "text": "Uma capa da invisibilidade encomendada de um mercador suspeitamente barato.",
+   "translation_status": "translated"
+  },
+  "item_xmas_one_ring": {
+   "context": "Evento de Natal (1.0.8): O Senhor dos Anéis ('o Um Anel', como nas edições brasileiras).",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "bd0c07e4b21521674fabe224d93027c3ab730bb7a90cac38a99d47caebcdba1e",
+   "text": "O Um Anel de Natal",
+   "translation_status": "translated"
+  },
+  "item_xmas_one_ring_desc": {
+   "context": "Dado por Grgla na cena da carpa (grgla_xmas_carp_give_03).",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "620f30a885a2928d34ae25bf10bc40bf951fa29ec81728ee92858e9746c54229",
+   "text": "Para o meu melhor amigo, Grgla. Por favor, manter longe de vulcões. Com carinho, Sauron.",
+   "translation_status": "translated"
+  },
+  "item_xmas_rudolph_nose": {
+   "context": "Evento de Natal (1.0.8): Rodolfo, a rena do nariz vermelho.",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "b6ca7e852aa4e45e8d0f96e1ed22107362f124818f0214e345f7b4ac82b62bef",
+   "text": "Nariz reserva do Rodolfo",
+   "translation_status": "translated"
+  },
+  "item_xmas_rudolph_nose_desc": {
+   "context": "Evento de Natal (1.0.8).",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "086284ce643bc79cd730cabd8e11ff3090a4ae925abc0ad2e1f8eb710f5cec20",
+   "text": "Brilha forte o bastante para guiar um exército. Infelizmente, também revela a sua posição.",
+   "translation_status": "translated"
+  },
+  "item_xmas_sack_of_holding": {
+   "context": "Evento de Natal (1.0.8): paródia da Bolsa Devoradora (Bag of Holding); 'sem fundo' sustenta a piada da descrição.",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "8c41b1db04b6d4f4d6f5077f03748550816f16bb57ff59754c15ddc67f8632ae",
+   "text": "Saco sem fundo",
+   "translation_status": "translated"
+  },
+  "item_xmas_sack_of_holding_desc": {
+   "context": "A piada é o limite do inventário.",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "b49e90f297e49c0119a58cb856053bb240f6c61b750c56f4da9359391eb4e0e3",
+   "text": "Agora você pode carregar itens sem limite. Ah, espera...",
+   "translation_status": "translated"
+  },
+  "item_xmas_santa_axe": {
+   "context": "Evento de Natal (1.0.8): machado. 'Santa's Little Helper' é o cachorro dos Simpsons, chamado 'Ajudante de Papai Noel' no Brasil.",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "af9ce4ac7c12b1f97366a33a0a35fa6ea4a343689c539932530a5d0c1e57ffaa",
+   "text": "Ajudante de Papai Noel",
+   "translation_status": "translated"
+  },
+  "item_xmas_santa_axe_desc": {
+   "context": "Evento de Natal (1.0.8).",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "7c77520712539f28e33220bbd069547546bb1ff54de524f72412113639d552d1",
+   "text": "Para derrubar árvores de Natal e lidar com elfos encrenqueiros.",
+   "translation_status": "translated"
+  },
+  "item_xmas_snow_globe": {
+   "context": "Evento de Natal (1.0.8): o ID cita um globo de neve.",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "0d484e66f1659157f02b56ebacb975b3069e0c1a9baeea30256de6456a268bdd",
+   "text": "Escudo do inverno particular",
+   "translation_status": "translated"
+  },
+  "item_xmas_snow_globe_desc": {
+   "context": "'White Christmas' adaptado como 'Natal com neve'.",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "ca5870ace2ebda41f4cee0f5c3dfb1db87147b35cbe2978fe35b9fa582fa6f72",
+   "text": "Todo mundo merece um Natal com neve. Até os seus inimigos.",
+   "translation_status": "translated"
+  },
+  "item_xmas_snow_globe_feat": {
+   "context": "Evento de Natal (1.0.8).",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "00b2263f1756915c0b1ba73998cbf1e87ad869d752ccad00219066bb2b89911e",
+   "terminology": [
+    "Freeze -> congelar"
+   ],
+   "text": "Tem {color:push}{color_value}5%{color:pop} de chance de congelar o atacante.",
+   "translation_status": "translated"
+  },
+  "item_xmas_snowball": {
+   "context": "Evento de Natal (1.0.8).",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "3d7075ccc8e60d2ffc6930bbda947fee46a07762673b1a29d473a7a9131618cf",
+   "terminology": [
+    "Stoneborn -> Nascido da Pedra"
+   ],
+   "text": "Primeira bola de neve de um Nascido da Pedra",
+   "translation_status": "translated"
+  },
+  "item_xmas_snowball_desc": {
+   "context": "Evento de Natal (1.0.8).",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "5e8b917d41d7986b7de070c95189df1de6d8c25ba546fed971cdad82532505cc",
+   "terminology": [
+    "Stoneborn -> Nascido da Pedra"
+   ],
+   "text": "Um jovem Nascido da Pedra fez esta bola no seu primeiro inverno. É uma pedra. Ninguém teve coragem de contar a ele.",
+   "translation_status": "translated"
+  },
+  "item_xmas_snowman_crown": {
+   "context": "Evento de Natal (1.0.8).",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "f8d41b2fb43bcb8b5214cf7d2ae63e25d2721a68cc67b89b80df079b1b16ed70",
+   "text": "Coroa do Rei dos Bonecos de Neve",
+   "translation_status": "translated"
+  },
+  "item_xmas_snowman_crown_desc": {
+   "context": "Evento de Natal (1.0.8).",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "bf0e54543c5861e2fc309fd7870495ee0a85be012869d26764ad24c0215b3c54",
+   "text": "Um símbolo de poder absoluto sobre cenouras, carvão e neve.",
+   "translation_status": "translated"
+  },
+  "item_xmas_socks": {
+   "context": "Evento de Natal (1.0.8).",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "508e073750bbe2a8052a77238adf787073b2ae7bd3a107c54ed9244b24ac3479",
+   "text": "As meias da decepção",
+   "translation_status": "translated"
+  },
+  "item_xmas_socks_desc": {
+   "context": "Evento de Natal (1.0.8).",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "a27ba6aead3305f5f5ff3db18e9665bb000a2a9da5445c50689a1cd6589bab06",
+   "text": "Você pediu uma espada lendária.",
+   "translation_status": "translated"
+  },
+  "item_xmas_sweater": {
+   "context": "Evento de Natal (1.0.8).",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "e8e6447c62ad03f4108bad2ab1a3d3ba58d1f8869168f151959bd2105b2e915f",
+   "text": "Suéter encantado da vovó",
+   "translation_status": "translated"
+  },
+  "item_xmas_sweater_desc": {
+   "context": "Evento de Natal (1.0.8).",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "6b8c9c016a7af3b406766969f399e9559d79f01720b3e0e3a6e40c0e9b41bb4f",
+   "text": "Ainda pinica, apesar das várias camadas de magia protetora.",
+   "translation_status": "translated"
   }
  },
  "locale": "pt-BR",

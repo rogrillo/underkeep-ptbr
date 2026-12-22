@@ -1,6 +1,6 @@
 """Container ``\\xFFDfT`` (arquivos ``*.rfile``, ``player_profile`` e saves).
 
-Layout observado (107/107 ``.rfile`` das builds 26592006, 26770834 e 27294428)::
+Layout observado (107/107 ``.rfile`` das builds 26592006, 26770834, 27294428 e 27473172)::
 
     0   magic   FF 44 66 54
     4   u32 LE  versão (=1)

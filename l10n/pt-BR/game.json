@@ -10010,6 +10010,15 @@
    "text": "Ent maligno",
    "translation_status": "translated"
   },
+  "enemy_evil_gift": {
+   "context": "Nome de inimigo (1.0.8): presente maligno do evento de Natal. Caixa de frase, como os demais inimigos.",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "04e8304bb317578625ece9d1c6dc43c890164f8e3a12ef041e2a809ca0d186a2",
+   "text": "Surpresa desagradável",
+   "translation_status": "translated"
+  },
   "enemy_fountain": {
    "context": "'Fountain' (objeto) -> 'Chafariz', para não confundir com 'a Fonte' (the Source).",
    "origin": "ia:lote-12",
@@ -10494,11 +10503,11 @@
    "translation_status": "translated"
   },
   "enter_red_mausoleum_intro_01": {
-   "context": "Fase 2F (1.0.7): o en desta build tem defeito de origem (a primeira frase aparece duplicada, com '[[' solto). A tradução segue o texto pretendido, sem a duplicação.",
+   "context": "Fase 2G (1.0.8): o defeito de origem da 1.0.7 (primeira frase duplicada, com '[[' solto) foi corrigido no en; a tradução já seguia o texto pretendido.",
    "origin": "ia:lote-10",
-   "review_note": "qa-auto:lote-10 (l10n-validate; amostragem IA). Revisão humana pendente. | Fase 2F (patch 1.0.7): original en revisado sem mudança de sentido; tradução conferida por IA e mantida.",
+   "review_note": "qa-auto:lote-10 (l10n-validate; amostragem IA). Revisão humana pendente. | Fase 2F (patch 1.0.7): original en revisado sem mudança de sentido; tradução conferida por IA e mantida. | Fase 2G (patch 1.0.8): original en corrigido (sem mudança de sentido); tradução conferida por IA e mantida.",
    "review_status": "pending",
-   "source_sha256": "37699ec2b257f55e27f33a8bec059e820ef98bc2d060f5d9db11d40fdd637479",
+   "source_sha256": "12719429a5048581a88fd0ebd9a7ccbb630eb1e0f5ecbf40c48ad19530ca9fca",
    "text": "A escada desce para um salão afogado em vermelho. A pedra transpira um brilho doentio, e as junções pulsam como veias sob o chão.",
    "translation_status": "translated"
   },
@@ -13737,6 +13746,105 @@
    "review_status": "pending",
    "source_sha256": "ca32bd6ab8064e8706a37de5b8a6bdf75de2a58f68245c6608ea0cc057bb0b86",
    "text": "A boca dele se retorce.{color_price} \"Pântano levou nome. Sobrou Grgla. Grgla basta.\"",
+   "translation_status": "translated"
+  },
+  "grgla_xmas_carp_01": {
+   "context": "Cena de Natal com Grgla (1.0.8).",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "98b12e10124e614f903d72f9a34b023220f6cb266315ce88ce078128a057d700",
+   "text": "Grgla fareja o ar. Os olhos dele se arregalam.",
+   "translation_status": "translated"
+  },
+  "grgla_xmas_carp_02": {
+   "context": "Grgla fala em 3ª pessoa, com frases curtas (glossário). 'fishy' -> 'peixinho'.",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "d6f1d00d1f6880ca537abb18020bda5d8942d4c87e50da555322846f157cfcc0",
+   "text": "{color_price}\"Hmmmpf... peixinho? Grgla sente cheiro de peixinho!\"",
+   "translation_status": "translated"
+  },
+  "grgla_xmas_carp_03": {
+   "context": "Grgla trata o grupo por 'vocês', como em grgla_maze_05.",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "8b23910980217b5e7fb0c79edb9af2c06bfbfbfe8873f7a129f02e78c7edb416",
+   "text": "{color_price}\"Têm peixinho para pobre Grgla? Sim? Sim?\"",
+   "translation_status": "translated"
+  },
+  "grgla_xmas_carp_choice": {
+   "context": "Escolha do evento de Natal (1.0.8), igual ao item item_xmas_carp.",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "854cd3aa0e53db66d4ea4b4fb83447f93ce6cfdedbe14ee9019f2ee0bca85eec",
+   "text": "{color_special}Mostrar a carpa natalina a Grgla.",
+   "translation_status": "translated"
+  },
+  "grgla_xmas_carp_choice_give": {
+   "context": "Escolha: dar a carpa.",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "aaef19fe97b7bc829e6ac6dadd07b048369b63f5f4b95bd7184342b5bb651101",
+   "text": "É sua, Grgla. Feliz Natal!",
+   "translation_status": "translated"
+  },
+  "grgla_xmas_carp_choice_keep": {
+   "context": "Escolha: guardar a carpa.",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "91084f85a37bf1fd80fb3a86b1b65f28fb8d84f446d67d1a352b80bb39bddd3a",
+   "text": "Ficar com o peixe.",
+   "translation_status": "translated"
+  },
+  "grgla_xmas_carp_give_01": {
+   "context": "Cena de Natal com Grgla (1.0.8).",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "5abac763478d3d7002faa60a295c06c1c9546b2ecbebcfab9451af350fb04f1b",
+   "text": "Grgla agarra a carpa e a abraça com força.",
+   "translation_status": "translated"
+  },
+  "grgla_xmas_carp_give_02": {
+   "context": "'precious' alude ao Gollum ('precioso').",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "831a06767154f7bbecdd83890d52a485294cfca13ec479b888d53506fd7f14f4",
+   "text": "{color_price}\"Obrigado, precioso! Peixinho lindo! Esta noite Grgla não dorme sozinho!\"",
+   "translation_status": "translated"
+  },
+  "grgla_xmas_carp_give_03": {
+   "context": "O anel é item_xmas_one_ring.",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "b520628f03e64cd9cf51f909fb8d5e431d16b30ae03a594c800ffffd6f72bce1",
+   "text": "Ele revira os seus tesouros e tira um anel de ouro.",
+   "translation_status": "translated"
+  },
+  "grgla_xmas_carp_give_04": {
+   "context": "Grgla fala em 3ª pessoa, com frases curtas.",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "0fb4ea1bc4bcb51130fdcc2608b2e3929d5b2979e95182a28a3801cf8ee5390e",
+   "text": "{color_price}\"Toma! Presentinho para vocês. Grgla gosta dele. Mas Grgla gosta mais de peixinho.\"",
+   "translation_status": "translated"
+  },
+  "grgla_xmas_carp_keep_01": {
+   "context": "Cena de Natal com Grgla (1.0.8).",
+   "origin": "ia:fase-2g",
+   "review_note": "Fase 2G (patch 1.0.8): entrada nova traduzida por IA. Revisão humana pendente.",
+   "review_status": "pending",
+   "source_sha256": "4f518e589b2c4ae8c462055ab7208ae7b6ad03b4a57d8244f7c8c24d67344313",
+   "text": "{color_price}\"Hmmmpf... pobre Grgla. Sem peixinho lindo.\"",
    "translation_status": "translated"
   },
   "guard_npc_default_talk_1": {

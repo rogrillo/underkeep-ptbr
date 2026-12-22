@@ -58,7 +58,7 @@ uma versão compatível. A tradução instalada contém uma cópia dos dados da 
 anterior do jogo e não deve ser usada com uma versão nova.
 
 ATUALIZANDO A PARTIR DE UMA VERSÃO ANTERIOR DA TRADUÇÃO
-Se uma versão anterior (por exemplo, a Beta 3) ainda estiver instalada, o instalador
+Se uma versão anterior (por exemplo, a Beta 4) ainda estiver instalada, o instalador
 desta versão a identifica e oferece removê-la antes de instalar a nova. A remoção usa
 o registro da versão anterior e apaga só a pasta que ela criou. Saves, configurações,
 arquivos da Steam e outros mods não são alterados.
